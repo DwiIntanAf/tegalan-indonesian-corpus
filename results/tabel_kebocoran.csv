@@ -1,0 +1,5 @@
+domain,split,test,pasangan_test_ada_di_train_%,kalimat_sumber_test_ada_di_train_%,near_dup_tegalan_%
+Percakapan,acak 80/10/10,714,9.0,12.9,16.4
+Percakapan,proper (grup + dedup + near-dup >= 90),636,0.0,0.0,0.0
+Kumparan,acak 80/10/10,1251,0.4,1.0,1.5
+Kumparan,proper (grup + dedup + near-dup >= 90),1240,0.0,0.0,0.0

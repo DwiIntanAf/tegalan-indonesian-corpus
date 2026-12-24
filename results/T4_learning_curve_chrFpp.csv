@@ -1,0 +1,9 @@
+train_domain,train_dir,test_ds,1000,2500,5000,5397,9978
+Kumparan,ind2teg,Kumparan,73.41 ± 0.00,75.75 ± 0.00,77.35 ± 0.00,,78.84 ± 0.07
+Kumparan,ind2teg,Percakapan,50.71 ± 0.00,52.45 ± 0.00,53.09 ± 0.00,,54.08 ± 0.34
+Kumparan,teg2ind,Kumparan,77.62 ± 0.00,79.96 ± 0.00,80.45 ± 0.00,,82.60 ± 0.10
+Kumparan,teg2ind,Percakapan,64.77 ± 0.00,64.56 ± 0.00,65.65 ± 0.00,,66.33 ± 0.49
+Percakapan,ind2teg,Kumparan,53.32 ± 0.00,48.34 ± 0.00,44.39 ± 0.00,44.32 ± 1.26,
+Percakapan,ind2teg,Percakapan,62.92 ± 0.00,65.36 ± 0.00,67.27 ± 0.00,66.90 ± 0.70,
+Percakapan,teg2ind,Kumparan,69.86 ± 0.00,70.36 ± 0.00,70.69 ± 0.00,70.25 ± 0.27,
+Percakapan,teg2ind,Percakapan,70.99 ± 0.00,73.74 ± 0.00,75.49 ± 0.00,75.08 ± 0.54,

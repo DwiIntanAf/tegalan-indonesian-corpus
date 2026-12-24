@@ -1,0 +1,31 @@
+model,train_data,train_dir,test_ds,ind2teg,teg2ind
+nllb,Kumparan,bidi,Kumparan,62.57 ± 0.25,69.45 ± 0.05
+nllb,Kumparan,bidi,Macro,42.28 ± 0.09,56.66 ± 0.34
+nllb,Kumparan,bidi,Percakapan,22.00 ± 0.25,43.87 ± 0.71
+nllb,Kumparan,ind2teg,Kumparan,62.59 ± 0.18,
+nllb,Kumparan,ind2teg,Macro,43.09 ± 0.34,
+nllb,Kumparan,ind2teg,Percakapan,23.58 ± 0.57,
+nllb,Kumparan,teg2ind,Kumparan,,69.89 ± 0.21
+nllb,Kumparan,teg2ind,Macro,,56.56 ± 0.34
+nllb,Kumparan,teg2ind,Percakapan,,43.22 ± 0.69
+nllb,Mix,bidi,Kumparan,62.02 ± 0.56,69.08 ± 0.27
+nllb,Mix,bidi,Macro,51.20 ± 0.80,63.42 ± 0.22
+nllb,Mix,bidi,Percakapan,40.38 ± 1.19,57.76 ± 0.23
+nllb,Mix,ind2teg,Kumparan,62.04 ± 0.63,
+nllb,Mix,ind2teg,Macro,51.29 ± 0.56,
+nllb,Mix,ind2teg,Percakapan,40.54 ± 0.50,
+nllb,Mix,teg2ind,Kumparan,,69.67 ± 0.11
+nllb,Mix,teg2ind,Macro,,63.85 ± 0.15
+nllb,Mix,teg2ind,Percakapan,,58.04 ± 0.28
+nllb,Percakapan,bidi,Kumparan,17.89 ± 1.64,46.65 ± 1.13
+nllb,Percakapan,bidi,Macro,29.80 ± 1.37,51.09 ± 0.30
+nllb,Percakapan,bidi,Percakapan,41.71 ± 1.11,55.53 ± 0.61
+nllb,Percakapan,ind2teg,Kumparan,16.99 ± 1.34,
+nllb,Percakapan,ind2teg,Macro,29.24 ± 0.55,
+nllb,Percakapan,ind2teg,Percakapan,41.48 ± 0.71,
+nllb,Percakapan,teg2ind,Kumparan,,49.79 ± 0.37
+nllb,Percakapan,teg2ind,Macro,,53.29 ± 0.12
+nllb,Percakapan,teg2ind,Percakapan,,56.79 ± 0.52
+nllb,ZS,none,Kumparan,23.65 ± 0.00,46.74 ± 0.00
+nllb,ZS,none,Macro,17.68 ± 0.00,40.66 ± 0.00
+nllb,ZS,none,Percakapan,11.71 ± 0.00,34.58 ± 0.00

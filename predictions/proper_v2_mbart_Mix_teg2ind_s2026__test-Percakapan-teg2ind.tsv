@@ -1,0 +1,637 @@
+src	ref	hyp	dir
+Hobiné nyong dolanan gitar.	Hobiku bermain gitar.	Hobiku bermain gitar.	teg2ind
+Apa sing nyong ngomong kuwé bener.	Apa yang aku katakan itu benar.	Apa yang saya katakan itu benar.	teg2ind
+Apa sing nyong ngomong bener.	Apa yang aku katakan itu benar.	Apa yang saya katakan benar.	teg2ind
+Tom mlayumlayu.	Tom berlari sepanjang jalan.	Tom memejamkan mata.	teg2ind
+Tom mohon maring Mary nggo ora lunga.	Tom memohon kepada Mary untuk tidak pergi.	Tom memohon kepada Mary untuk tidak pergi.	teg2ind
+dhéwéké kakang lanangku.	Dia kakak lakilakiku.	Dia kakakku.	teg2ind
+Tom muter gagang lawang alon-alon.	Tom memutar gagang pintu secara perlahan.	Tom me memutar jalan secara perlahan.	teg2ind
+Kowen nduwé alesan sing bener nggo sewot.	Kamu punya alasan tepat untuk marah.	Kamu punya alasan yang sebenarnya untuk marah.	teg2ind
+Aja sampe nyong ngantem kowen.	Jangan sampai aku memukulmu.	Jangan sampai aku memukulmu.	teg2ind
+Tom lagi nggoleti kowen.	Tom sedang mencarimu.	Tom sedang mencarimu.	teg2ind
+Wis ora ana sing péngén nyong omongi.	Sudah tidak ada yang ingin aku katakan.	Sudah tidak ada yang ingin kukatakan.	teg2ind
+Aja nyain kuwé maring nyong.	Jangan berikan itu padaku.	Jangan memberi itu padaku.	teg2ind
+Nyong tetep tinggal.	Aku tetap tinggal.	Aku tetap tinggal.	teg2ind
+kiyé dompeté nyong sing ilang minggu wingi.	Ini dompet saya yang hilang minggu lalu.	Ini dompetku yang hilang minggu lalu.	teg2ind
+Kadang wong nggawé keputusan sing ora masuk akal.	Terkadang orang membuat keputusan yang tidak masuk akal.	Kadang orang membuat keputusan yang tidak masuk akal.	teg2ind
+kowen bisa diandalna.	Kau bisa mengandalkannya.	Kau bisa mengandalkan.	teg2ind
+Ndelengna nyong apa sing kowen tuku.	Tunjukkan padaku apa yang kamu beli.	Perlihatkan padaku apa yang kau beli.	teg2ind
+Nyong cukup ahli nang pertolongan pertama.	Saya cukup ahli dalam pertolong pertama.	Aku cukup ahli di pertolongan pertama.	teg2ind
+Wis sué dhéwék saling kenal.	Sudah lama kami saling kenal.	Sudah lama kami saling mengenal.	teg2ind
+dhéwék mangan neng ndi bengi kiyé.	Kami makan di mana malam ini.	Kami makan di mana malam ini.	teg2ind
+Tom luwih gedhé timbang nyong.	Tom lebih besar ketimbang aku.	Tom lebih besar daripada aku.	teg2ind
+Tom seneng mblusuk nang gunung.	Tom tertarik pada pendakian gunung.	Tom suka pergi ke gunung.	teg2ind
+Ana ngendi stasiun sepure?	Ada di mana stasiun kereta apinya?	Ada di mana stasiun keretanya?	teg2ind
+Ana nang ndi stasiun sepure?	Ada di mana stasiun kereta apinya?	Ada di mana stasiun keretanya?	teg2ind
+Ana apa sesuaatu nang nduwur lantai?	Apa ada sesuatu di atas lantai?	Ada apa sesuaatu di atas lantai?	teg2ind
+Apakah ini tepat.	Apakah ini tepat.	Apakah ini tepat.	teg2ind
+Apa kowen kélingan bengi pas Tom lahir?	Apa kau ingat malam ketika Tom lahir?	Apa kamu ingat malam saat Tom lahir?	teg2ind
+dhéwéké balik sing Sydney dina kié.	Dia kembali dari Sydney hari ini.	Dia pulang dari Sydney hari ini.	teg2ind
+perusahan jepang umumnya menyediakan seragam nggo para karyawannya.	Perusahan Jepang umumnya menyediakan seragam untuk para karyawannya.	perusahan jepang biasanya menyediakan seragam bagi para karyawannya.	teg2ind
+kowen miki ngendi.	Tadi kamu di mana.	Kamu tadi di mana.	teg2ind
+kiyé Kapale nyong.	Ini kapalku.	Ini Kapal saya.	teg2ind
+Bisane kowen kepikiran kuwé.	Kenapa kau berpikir begitu.	Mengapa kamu terburu-buru itu.	teg2ind
+kowen kudu nglaksakna tugasmu.	Kau harus melaksanakan tugasmu.	Kamu harus menjalankan tugasmu.	teg2ind
+kowen ngerti ora napa Tom ora teka neng rapat awan dhéwéké?	Apa kamu tahu kenapa Tom tidak hadir pada rapat tadi siang?	Apa kau tahu kalau Tom tidak datang ke rapat siang itu?	teg2ind
+Apatemene nyong ana neng kéné.	Apartemen saya ada di dekat sini.	Apakah tempat tinggalku di sini.	teg2ind
+Sepertiné nying ora bakal bisa lulus tes.	Sepertinya saya tidak akan bisa lulus tes.	Sepertinya aku tidak akan bisa lulus tes.	teg2ind
+Nyong kudu lunga maring toilet.	Aku harus pergi ke toilet.	Saya harus pergi ke toilet.	teg2ind
+Nyong kudu lunga maring toilet.	Saya harus pergi ke toilet.	Saya harus pergi ke toilet.	teg2ind
+Puter Musik.	Putarlah musik.	Putar Musik.	teg2ind
+Nyong ora nduwé jawaban-jawaban kuwé.	Aku tidak memiliki jawabanjawaban itu.	Aku tidak punya jawaban-jawaban itu.	teg2ind
+Ning kana ana kalender nggantung neng tembok.	Di sana terdapat kalender menggantung di dinding.	Di sana ada kalender tergantung pada tembok.	teg2ind
+dhéwéké meriksa apakah ruangan kiyé kosong.	Mereka memeriksa apakah ruangan itu kosong.	Dia memeriksa apakah ruangan ini kosong.	teg2ind
+Nyong kudu nyelesaikena gawéan kuwé pas tanggal sing ditentukena.	Aku harus menyelesaikan pekerjaan itu pada tanggal yang ditentukan.	Saya harus menyelesaikan pekerjaan itu pada tanggal yang ditentukan.	teg2ind
+dhéwék kudu perhatikna loroné wong tuané dhèwèk.	Kita harus memperhatikan kedua orang tua kita.	Kita harus memperhatikan kedua orang tua kita.	teg2ind
+Tom seneng nemen neng njaba.	Tom sangat suka berada di luar.	Tom sangat suka di luar.	teg2ind
+Tpm pan nunggu anjog Mary tiba.	Tom akan menunggu hingga Mary tiba.	Alhamdulillah akan menunggu hingga Mary tiba.	teg2ind
+Tom kelas pira.	Tom kelas berapa.	Tom kelas berapa.	teg2ind
+Aja jorna Tom ngrungokna ngomongna kuwé .	Jangan biarkan Tom mendengarkanmu mengatakan itu.	Jangan biarkan Tom mendengarnya.	teg2ind
+Tom seneng krungu nembangé Mary.	Tom suka mendengar nyanyian Mary.	Tom suka mendengar nenek Mary.	teg2ind
+kuwé njengkelna nemen.	Itu sangat menjengkelkan.	Itu sangat marah.	teg2ind
+dhéwéké kepilih sekang sepuluhewu pendaftar liyané.	Dia terpilih dari sepuluh ribu pendaftar lainnya.	Dia terpilih dari sepuluh ribu pendaftar lainnya.	teg2ind
+dhéwék nyambut gawé demi damaié dunia.	Kami bekerja demi perdamaian dunia.	Kami bekerja demi damai dunia.	teg2ind
+Nyong nduwé konco sing bapaké novelis kondhang.	Aku punya teman yang ayahnya novelis terkenal.	Aku punya teman yang ayahnya novelis terkenal.	teg2ind
+Tom lunga maring sekolahan karo bocah lanang nyong.	Tom pergi ke sekolah bersama dengan anak laki-laki saya.	Tom pergi ke sekolah bersama anak laki-lakiku.	teg2ind
+Ujian apa kuwé.	Ujian apa itu.	Ujian apa itu.	teg2ind
+Nyong harap kelasé dhéwéké ruangané atis.	Aku harap kelas kita berpendingin ruangan.	Aku harap kelas kita akan dingin.	teg2ind
+Ana masalah ora karo carané dhéwéké nggedhékna anak-anaké?	Adakah masalah dengan cara mereka membesarkan anak-anaknya?	Apakah ada masalah dengan cara mereka menggendong anak-anaknya?	teg2ind
+Nang endi Tom karo keluargané manggon?	Dimana Tom dan keluarganya tinggal?	Di mana Tom dan keluarganya tinggal?	teg2ind
+Wesi luih guna daripada emas.	Besi lebih berguna daripada emas.	besi lebih berguna daripada emas.	teg2ind
+Sekabèhane kesalahanku.	Seluruhnya adalah kesalahanku.	Semuanya adalah kesalahanku.	teg2ind
+dhéwék cuma nduwé telung jam.	Kita hanya punya tiga jam.	Kami hanya memiliki tiga jam.	teg2ind
+Nyong mikire Tom wong sing agresif.	Aku pikir Tom adalah seorang yang agresif.	Aku pikir Tom adalah orang yang agresif.	teg2ind
+Tulung.	Tolong.	Tolong.	teg2ind
+Rapaté rampung pas pukul sanga.	Rapatnya selesai pada pukul sembilan.	Rapatnya selesai pada pukul sembilan.	teg2ind
+Nyong ora bisa nekuk tangan tengenku.	Aku tidak bisa menekuk tangan kananku.	Aku tidak bisa menyentuh tangan kananku.	teg2ind
+Nyong ora arep nganggo sepatu-sepatu kiyè maning.	Aku tidak akan mengenakan sepatu-sepatu ini lagi.	Aku tidak akan mengenakan sepatu-sepatu ini lagi.	teg2ind
+Nyong pan nukukena pakean apa baé sing kowen péngin.	Saya akan membelikan pakaian apa saja yang kamu mau.	Aku akan membelikanmu pakaian apapun yang kau inginkan.	teg2ind
+Olih nyong traktir nginung.	Mau aku traktir minum.	Bolehkah saya traktir minum.	teg2ind
+Masalahé nyong ora nduwé dhuwit.	Masalahnya saya tidak punya uang.	Masalahnya saya tidak punya uang.	teg2ind
+Tom mlayu metu maring dalan.	Tom berlari keluar ke jalan.	Tom berlari keluar ke jalan.	teg2ind
+Nyong weruh kowen berkendara ngelewati umahé nyong miki ésuk.	Aku melihatmu berkendara melewati rumahku pagi ini.	Aku melihatmu berkendara melewati rumahku tadi pagi.	teg2ind
+Tau maring Amerika?	Pernah ke Amerika?	Pernah ke Amerika?	teg2ind
+Duite wis ilang.	Uang telah menghilang.	Uangnya sudah hilang.	teg2ind
+Aja nggawe nyong ngguyu.	Jangan buat aku tertawa.	Jangan membuatku tertawa.	teg2ind
+Aja nggawe nyong ngguyu.	Jangan membuatku tertawa.	Jangan membuatku tertawa.	teg2ind
+Ana prau dayung nang sebelah kana.	Ada perahu dayung di sebelah sana.	Ada perahu dayung di sebelah sana.	teg2ind
+Apa kowen kaya peanut mentega.	Kamu suka selai kacang.	Apakah kamu seperti peanut mentega.	teg2ind
+Sekang endi kowen entuk sepatu aneh dhéwéké?	Dari mana kamu mendapatkan sepatu aneh itu?	Dari mana kamu dapat sepatu aneh itu?	teg2ind
+Moga baé Tom déwékan.	Semoga saja Tom sendirian.	Semoga saja Tom sendiri.	teg2ind
+kowen kudu mbayar regane.	Kau harus membayar harganya.	Kamu harus membayar harganya.	teg2ind
+Tom ora tau kumisen.	Tom tak pernah berkumis.	Tom tidak pernah kumerkan.	teg2ind
+Mesthi waé ana waé sing rusak neng mesin kuwé.	Selalu saja ada yang rusak pada mesin itu.	Hampir lama ada wawa yang rusak di mesin itu.	teg2ind
+Ora kabèh pegawai teka hadir.	Tidak semua pegawai datang hadir.	Tidak semua pegawai hadir.	teg2ind
+Nyong njalani urip dengan baik.	Aku menjalani hidup yang baik.	Aku menjalani hidup dengan baik.	teg2ind
+kowen wani nemen.	Kamu berani sekali.	Kau sangat berani.	teg2ind
+Butuh wektu pira tekan stasiun nganggo taksi?	Berapa lama menuju stasiun dengan taksi?	Butuh waktu berapa sampai stasiun dengan taksi?	teg2ind
+Kopine kurang.	Kopinya kurang.	Kopinya kurang.	teg2ind
+Tom ngenteni Mary neng ngarep beranda.	Tom menunggu Mary di beranda depan.	Tom menunggu Mary di depan beranda.	teg2ind
+Bisa ora kowen ora ikut campur urusan kiyé.	Bisakah kau tidak ikut campur dalam urusan ini.	Bisakah kamu tidak ikut campur urusan ini.	teg2ind
+Nyong perlu njukut dhuwit neng bank.	Saya perlu mengambil uang di bank.	Aku perlu mengambil uang di bank.	teg2ind
+Nyong melu neng njero kelompok musik.	Aku tergabung dalam sebuah kelompok musik.	Aku ikut di dalam kelompok musik.	teg2ind
+Mary lunga maring salon.	Mary pergi ke salon.	Mary pergi ke salon.	teg2ind
+Nyong ora pernah acan-acan ketemu dhéwéké.	Aku tidak pernah sekalipun bertemu dengannya.	Aku tidak pernah pura-pura bertemu dengannya.	teg2ind
+Apa sing salah neng kowen.	Apa yang salah denganmu.	Apa yang salah padamu.	teg2ind
+Tom ngadek neng nduwur anak tangga.	Tom berdiri di atas anak tangga.	Tom berdiri di atas anak tangga.	teg2ind
+Umah kuwé dicet daning seorang profesional.	Rumah itu dicat oleh seorang profesional.	Rumah itu didatangi oleh seorang profesional.	teg2ind
+Tom kelakuané kaya ora ngringokna.	Tom berlaku seolah-olah tidak mendengarkan.	Tom bertindak seperti tidak mendengar.	teg2ind
+Beneri ejaané nyong yèn salah.	Koreksi ejaan saya bila itu salah.	Beneri ejaanku kalau salah.	teg2ind
+Tangi.	Bangunlah.	Bangun.	teg2ind
+Tangi.	Bangun.	Bangun.	teg2ind
+Tangilah.	Bangunlah.	Bangunlah.	teg2ind
+Miki ana masalah nang sekolahan.	Tadi ada masalah di sekolah.	Tadi ada masalah di sekolah.	teg2ind
+waktune tangi.	Waktunya bangun.	waktunya bangun.	teg2ind
+Apa sing dokter ngomongi.	Apa yang dokter katakan.	Apa yang dokter katakan.	teg2ind
+Tudokna paspormu.	Tunjukkan paspor Anda.	Totalkan paspormu.	teg2ind
+Tom nawakna kursiné maring mbok-mbok sing wis tuwa.	Tom menawarkan kursinya kepada seorang nenek.	Tom menawarkan kursinya kepadambok-mbok yang sudah tua.	teg2ind
+Bisane dhéwéké balik luwih cepet.	Kenapa dia pulang lebih awal.	Kenapa dia pulang lebih awal.	teg2ind
+Uculna jasmu.	Lepaskan jasmu.	Lepaskan jasmu.	teg2ind
+dhéwéké pada mangkat disit sadurungé film-é entong.	Mereka beranjak pergi sebelum filmnya berakhir.	Mereka berangkat dulu sebelum film-nya habis.	teg2ind
+Film kiyé dasaré sing novel.	Film ini didasarkan pada novel.	Film ini dasarnya yang novel.	teg2ind
+para ilmuwan memperdebatkan teoriné tentang kepunahan dinosaurus.	Para ilmuwan memperdebatkan teorinya tentang kepunahan dinosaurus.	Para ilmuwan memperdebatkan teorinya tentang kepunahan dinosaurus.	teg2ind
+Pekerjaane énggal rampung.	Pekerjaannya hampir selesai.	Pekerjaannya hampir selesai.	teg2ind
+Liliné padam dhèwèk.	Lilinnya padam dengan sendirinya.	Lilinnya padam sendiri.	teg2ind
+Ora mung kowén tok sing krasa luwé.	Bukan hanya kamu saja yang merasa lapar.	Tidak hanya kamu saja yang merasa luang.	teg2ind
+Kepriben keadaane sedulurmu.	Bagaimana keadaan saudaramu.	Bagaimana keadaan saudaramu.	teg2ind
+dhéwéké teka nganggo bis.	Dia datang dengan bus.	Dia datang dengan bus.	teg2ind
+Pernah weruh UFO.	Pernah melihat UFO.	Pernahkah UFO.	teg2ind
+Ngapa kowén ndeleng nyong kaya kuwé ?	Mengapa kamu memandangku seperti itu?	Kenapa kamu melihatku seperti itu?	teg2ind
+Bakal memakan waktu sepira suwé.	Akan memakan waktu berapa lama.	Akan memakan waktu berapa lama.	teg2ind
+Truke nambrak asune dhéwék.	Sebuah truk menabrak anjing kami.	Truknya menabrak anjing kami.	teg2ind
+dhéwéké sing Somalia.	Dia dari Somalia.	Dia dari Somalia.	teg2ind
+kowen enom.	Kamu muda.	Kamu muda.	teg2ind
+berikan nyong sedikit waktuné. nyong yakin nyong bisa nemokena cara nggo menyelesaikan masalah kiyé.	Berikan aku sedikit waktu. Aku yakin aku bisa menemukan cara untuk menyelesaikan masalah ini.	berikan aku sedikit waktunya. Aku yakin aku bisa menemukan cara untuk menyelesaikan masalah ini.	teg2ind
+ésih ana akéh musik sing pan dhéwéké puter, dadi aja mengendi-endi.	Masih ada banyak musik yang akan kami putar, jadi jangan ke mana-mana.	Masih ada banyak musik yang akan dia puter, jadi janganendi-endi.	teg2ind
+Nyong yakin kowen mahami kuwé.	Aku yakin kau memahaminya.	Saya yakin kamu memahami itu.	teg2ind
+Cuma kiyé kamera sing nyong olihna.	Hanya ini kamera yang aku dapatkan.	Hanya ini kamera yang saya dapat.	teg2ind
+Nyong pikir nyong ngarti bisané Tom ora seneng maring Mary.	Aku pikir aku tahu kenapa Tom tidak suka pada Mary.	Aku pikir aku tahu kenapa Tom tidak menyukai Mary.	teg2ind
+ngentèni neng kéné sampe nyong balik.	Tunggulah di sini hingga aku kembali.	Tunggu di sini sampai aku kembali.	teg2ind
+Umah kuwé ndékéné nyong.	Rumah itu milikku.	Rumah itu milikku.	teg2ind
+Nyong seneng rambute kowen.	Aku suka rambutmu.	Aku suka rambutmu.	teg2ind
+dhéwéké kudu nduwé ngandhani.	Dia pasti sudah berkata bohong.	Dia harus memberi tahu.	teg2ind
+Mbariken kuwé manjing akal.	Lagipula itu masuk akal.	Keduanya masuk akal.	teg2ind
+Anggere baé kowen ngandhani nyong luwih awal.	Andai saja kau memberitahuku lebih awal.	Kau memberitahuku lebih awal.	teg2ind
+Tom ora bisa dolanan tenis.	Tom tidak bisa bermain tenis.	Tom tidak bisa bermain tenis.	teg2ind
+Cangkemé Tom diplester nganggo lakban.	Mulut Tom diplester dengan lakban.	Kaki Tom dipukul dengan lakban.	teg2ind
+Nyong ora yakin.	Aku tidak yakin.	Aku tidak yakin.	teg2ind
+Sing ndi asalmu.	Dari mana asalmu.	Dari mana asalmu.	teg2ind
+Bisa kowen ndandanine.	Bisakah kau memperbaikinya.	Bisakah kau memperbaikinya.	teg2ind
+Luwih apik nyong mati daripada nyong lunga.	Lebih baik aku mati daripada aku pergi.	Lebih baik aku mati daripada aku pergi.	teg2ind
+Tom kayané ora bisa nglakuknane.	Tom mungkin tidak bisa melakukannya.	Tom mungkin tidak bisa melakukannya.	teg2ind
+Nang kana ora ana wong selain Tom.	Di sana tidak ada orang selain Tom.	Di sana tidak ada orang selain Tom.	teg2ind
+apiké kowen njagong nang kéné.	Sebaiknya kau duduk di sini.	Sebaiknya kamu duduk di sini.	teg2ind
+Apa jurusanmu Tom.	Apa jurusanmu Tom.	Jurusanmu Tom.	teg2ind
+kowen ngerti kuwé , oya?	Kamu tahu itu, kan?	Kamu tahu itu, kan?	teg2ind
+dhéwéké sempurna.	Dia sempurna.	Dia sempurna.	teg2ind
+Apa pendapate kowen tentang Reggae.	Apa pendapat Anda tentang Reggae.	Apa pendapatmu tentang Reggae.	teg2ind
+Ana sing bisa nyong bantu.	Ada yang bisa saya bantu.	Ada yang bisa saya bantu.	teg2ind
+James Cameron nggawé cara anyar neng gawé film.	James Cameron membuat cara baru dalam membuat film.	James Cameron membuat cara baru dalam membuat film.	teg2ind
+Nyong mbeke mulai.	Aku baru saja memulainya.	Aku baru mulai.	teg2ind
+Nyong mbeke mulai.	Aku baru saja mulai.	Aku baru mulai.	teg2ind
+Tom golék panggonan mangan sing regané terjangkau.	Tom mencari tempat makan dengan harga yang terjangkau.	Tom memilih tempat makan yang harganya terjangkau.	teg2ind
+Tom selalu apik maring nyong.	Tom selalu baik kepadaku.	Tom selalu baik padaku.	teg2ind
+Tom ora pan pernah berkencan kari seseorang kaya Mary.	Tom tidak akan pernah berkencan dengan seseorang seperti Mary.	Tom tidak akan pernah berkencan karena seseorang seperti Mary.	teg2ind
+dhéwék wis ora nduwé roti maning.	Kita sudah tidak punya roti lagi.	Kita sudah tidak punya roti lagi.	teg2ind
+Nyerah ora jawaban.	Menyerah bukan jawaban.	Serah tidak jawaban.	teg2ind
+Teruslah mengemudi.	Teruslah mengemudi.	Teruslah mengemudi.	teg2ind
+dhéwék beruntung wis urip.	Kita beruntung sudah hidup.	Kita beruntung sudah hidup.	teg2ind
+dhéwék beruntung wis urip.	Kami beruntung sudah hidup.	Kita beruntung sudah hidup.	teg2ind
+dhéwéké nduwé selera seni sing duwur.	Dia punya selera seni yang tinggi.	Dia punya selera seni yang tinggi.	teg2ind
+dhéwéké nduwé sepuluh anak.	Dia mempunyai sepuluh anak.	Dia punya sepuluh anak.	teg2ind
+Nyong péngin dhéwéké ana nang kantore nyong.	Saya ingin dia ada di kantorku.	Saya ingin dia ada di kantor saya.	teg2ind
+Nyong nduwé mobil anyar warna abang.	Aku punya mobil baru warna merah.	Aku punya mobil baru warna merah.	teg2ind
+Tom mutusna nggo nyalonna dhéwéké dadi ketua kelas.	Tom memutuskan untuk mencalonkan diri sebagai ketua kelas.	Tom memutuskan untuk menyalonkan dirinya sebagai Ketua kelas.	teg2ind
+Aku wis langganan majalah kuwi patang taun.	Aku sudah berlangganan majalah itu selama empat tahun.	Aku sudah langganan majalah itu empat tahun.	teg2ind
+Apa status perkawinanmu.	Apa status perkawinanmu.	Apa status pernikahanmu.	teg2ind
+Bisane kowen melakukena.	Kenapa kau melakukannya.	Kenapa kamu melakukannya.	teg2ind
+Ibu péngin nyong kuliah neng Swiss.	Ibu ingin aku kuliah di Swiss.	Ibu ingin saya kuliah di Swis.	teg2ind
+Tom ngomong kiyé ora manjing akal.	Tom berkata ini tidak masuk akal.	Tom bilang ini tidak masuk akal.	teg2ind
+Apa kowen bener-bener berpikir nék kuwé adalah apa sing Tom péngini?	Apa kamu benar-benar berpikir kalau itu adalah apa yang Tom inginkan?	Apa kau benar-benar berpikir bahwa itu adalah apa yang Tom inginkan?	teg2ind
+kuwé cukup luar biasa.	Itu cukup luar biasa.	Itu cukup luar biasa.	teg2ind
+Nyong ora ngarti sama sekali.	Aku tidak tahu sama sekali.	Aku tidak tahu sama sekali.	teg2ind
+Nyong njorogna Tom maring njero banyu.	Saya mendorong Tom kedalam air.	Aku menarihkan Tom ke dalam air.	teg2ind
+Luwih apik dhéwék ninggalna dhéwéké ora kedemek.	Lebih baik kita meninggalkannya tidak tersentuh.	Lebih baik kita meninggalkannya tanpa menyentuh.	teg2ind
+Karepe kowen.	Terserah padamu.	Bagaimana kamu.	teg2ind
+Aja kerja terlalu akas.	Jangan bekerja terlalu keras.	Jangan bekerja terlalu keras.	teg2ind
+kowen kudu tetep njaga.	Kau harus tetap terjaga.	Kau harus tetap menjaganya.	teg2ind
+Liburan musim panasé mulé esuk senin.	Liburan musim panasnya mulai besok Senin.	Liburan musim panasnya mulai tumbuh pagi Senin.	teg2ind
+kowen ngerti Tom lagi nglakoni apa nang kéné?	Apakah kamu tahu apa yang Tom lakukan di sini?	Kamu tahu Tom sedang melakukan apa di sini?	teg2ind
+Neng Jepang saiki jam telu esuk.	Di Jepang sekarang 3:00 pagi.	Di Jepang sekarang jam tiga pagi.	teg2ind
+Apa kuwé UFO.	Apa itu UFO.	Apa itu UFO.	teg2ind
+Pira regaa sewa nggo ruangan kie?	Berapa biaya sewa untuk ruangan ini?	Berapa harga sewa untuk ruangan ini?	teg2ind
+Apa myong kurang jelas.	Apa aku kurang jelas.	Apa aku kurang jelas.	teg2ind
+Apa kowen pikir kuwé penting nggo dhéwéké?	Apa kau pikir itu penting bagi kami?	Apa kamu pikir itu penting untuk kita?	teg2ind
+Laka sing kudu ngarti.	Tidak ada yang harus tahu.	Tidak ada yang perlu tahu.	teg2ind
+Iki pisanan awaké dhéwéké nganakaké konser neng Australia.	Ini kali pertama kami mengadakan konser di Australia.	Ini adalah pertama kalinya dia mengadakan konser di Australia.	teg2ind
+Tentu baé.	Tentu saja.	Tentu saja.	teg2ind
+kowen gelem nari karo nyong?	Maukah kamu berdansa denganku?	Maukah kau berdansa denganku?	teg2ind
+Nyong kejebak nang macetan lalu lintas.	Aku terjebak dalam kemacetan lalu lintas.	Aku terjebak di kemacetan lalu lintas.	teg2ind
+dhéwéké durung teka. Mbokmenawa ketinggalan bis.	Dia belum datang. Dia pasti ketinggalan bis.	Dia belum datang. Brewalah ketinggalan bus.	teg2ind
+Tolong ngein Tom kesempatan liyané, ok?	Tolong beri Tom kesempatan lain, OK?	Tolong berikan Tom kesempatan lain, ok?	teg2ind
+dhéwék dikageti daning musuh.	Kami dikejutkan oleh musuh.	Kami dikagetkan oleh musuh.	teg2ind
+Apa kowen tenanan mikir yèn nyong luwih milih manggon neng Boston ketimbang Chicago?	Apa kamu benar-benar mengira kalau aku lebih memilih tinggal di Boston ketimbang Chicago?	Apa kamu benar-benar berpikir bahwa aku lebih memilih tinggal di Boston daripada di Chicago?	teg2ind
+Apa kowen anggota sing komite.	Apakah Anda anggota dari komite.	Apa kau anggota yang komite.	teg2ind
+Nyong gedhé nang Boston.	Aku besar di Boston.	Aku besar di Boston.	teg2ind
+Kepriben angger renang.	Bagaimana kalau pergi berenang.	Bagaimana kalau berenang.	teg2ind
+Nyong setuju.	Aku setuju.	Saya setuju.	teg2ind
+kiyé menyedihkan nemen.	Ini sangat menyedihkan.	Ini sangat menyedihkan.	teg2ind
+Mary kuwé dudu pacare nyong.	Mary itu bukan pacarku.	Mary adalah bukan pacarku.	teg2ind
+Tom pancen ora ana neng omah wektu nyong teka ngunjungi dhéwéké.	Tom benar-benar tidak ada di rumah saat kami datang mengunjunginya.	Tom memang tidak ada di rumah saat aku datang mengunjunginya.	teg2ind
+Tom ora mangan karo ngginung selama telung dina.	Tom tidak makan dan minum selama tiga hari.	Tom tidak makan dan minum selama tiga hari.	teg2ind
+Yuh dhéwék pada turu.	Mari kita pergi tidur.	Mari kita tidur.	teg2ind
+Namane dhéwéké Tom.	Namanya Tom.	Namanya dia Tom.	teg2ind
+Tom terlambat mangan bengi.	Tom terlambat untuk makan malam.	Tom terlambat makan malam.	teg2ind
+Tom siji-sijiné neng keluargané sing tau lunga neng Australia.	Tom satu-satunya di keluarga kami yang pernah pergi ke Australia.	Tom satu-satunya dalam keluarganya yang pernah pergi ke Australia.	teg2ind
+Apa ana panganan sing ora kowen seneng?	Apa ada makanan yang tidak kamu suka?	Apa ada makanan yang tidak kamu sukai?	teg2ind
+Wong lia aja nggo dolanan.	Jangan mempermainkan orang lain.	Orang lain jangan untuk bermain.	teg2ind
+Aja dolanani wong lia.	Jangan mempermainkan orang lain.	Jangan mempermainkan orang lain.	teg2ind
+Tom ora perlu lunga maring kana dhéwékan.	Tom tidak perlu pergi ke sana sendirian.	Tom tidak perlu pergi ke sana sendirian.	teg2ind
+Petakonan-petakonan kiyé bisa dijawab dengan cukup gampang.	Pertanyaan-pertanyaan ini bisa dijawab dengan cukup mudah.	Petakonan-petakonan ini bisa dijawab dengan cukup mudah.	teg2ind
+dhéwéké mbeke pan mangkat sekolah.	Dia baru akan berangkat menuju ke sekolah.	Dia baru saja berangkat sekolah.	teg2ind
+Monggoh maca tulisan nang ngisor kiyé.	Silakan baca tulisan di bawah ini.	Silakan membaca tulisan di bawah ini.	teg2ind
+kota dhéwéké salah siji kota paling polusi neng donya.	Kota itu salah satu kota paling berpolusi di dunia.	Kota itu salah satu kota terlucu di dunia.	teg2ind
+Meluni kata hatimu.	Ikutilah kata hatimu.	Ikuti kata hatimu.	teg2ind
+Bangsa Norman naklukna Inggris nang taun 1066.	Bangsa Norman menaklukkan Inggris pada tahun 1066.	Bangsa Norman membutuhkan Inggris pada tahun 1066.	teg2ind
+Tom bisa baé dipateni.	Tom bisa saja terbunuh.	Tom bisa saja dipadamkan.	teg2ind
+Nyong neng umah ngésuk.	Aku ada di rumah besok.	Saya di rumah besok.	teg2ind
+kami sangat mengharapkan bantuan kowen dalam mendukung upaya mereka.	Kami sangat mengharapkan bantuan Anda dalam mendukung upaya mereka.	Kami sangat berharap bantuan kamu dalam mendukung upaya mereka.	teg2ind
+Mung ndelok rai kowen waé, nyong ngerti yèn kowen duwé kabar apik.	Dengan melihat mukamu saja, saya tahu bahwa kamu punya berita bagus.	Hanya melihat wajahmuwa, aku tahu kalau kamu memiliki kabar baik.	teg2ind
+Aja nyentuh mobilé nyong.	Jangan sentuh mobilku.	Jangan menyentuh mobilku.	teg2ind
+Beberapa sing dhéwék benci dhéwéké.	Beberapa dari kami membencinya.	Beberapa yang kami benci itu.	teg2ind
+dokter bédah sing menangani operasi tom sangat berpengalaman dan dihormati.	Dokter bedah yang menangani operasi Tom sangat berpengalaman dan dihormati.	dokter bedah yang menangani operasi Tom sangat dilantik dan dihormati.	teg2ind
+Nyong matur suwun maring kowen.	Aku berterima kasih padamu.	Aku berterima kasih kepadamu.	teg2ind
+kowen nggawe nyong bahagia.	Kamu membuatku bahagia.	Kau membuatku begitu bahagia.	teg2ind
+Bagaimana kowen ngarti nék Tom bakal dipecat?	Bagaimana kamu tahu kalau Tom akan dipecat?	Bagaimana kamu tahu kalau Tom akan dipecat?	teg2ind
+Bank buka anjog jam pira.	Banknya buka sampai pukul berapa.	Bank buka pada pukul berapa.	teg2ind
+Latané wong-wong kuwé ndeleng srengengé mentas.	Kemudian mereka melihat matahari terbit.	Kemudian orang-orang itu melihatrengnya menanjak.	teg2ind
+Jembatané wis dibangun sedurungé waktu kuwé.	Jembatannya telah dibangun sebelum waktu itu.	Jembatannya sudah dibangun sebelum waktu itu.	teg2ind
+Klalena.	Lupakan.	Lupakan.	teg2ind
+Jengkel ora ngein manfaat apa-apa.	Marah tidak memberikan manfaat apa-apa.	Mereka tidak memberi manfaat apa-apa.	teg2ind
+Nyong ora ngarti nék bapané kowen keh wis ninggal.	Saya tidak tahu kalau Ayah Anda telah meninggal dunia.	Aku tidak tahu kalau ayahmu sudah meninggal.	teg2ind
+Wong-wong sing nyopir kudu manut karo aturan lalu lintas.	Para pengendara harus mematuhi peraturan lalu-lintas.	Orang-orang yang mengemudi harus patuh dengan aturan lalu lintas.	teg2ind
+Nyong krungu kowen kelangan kerjaanmu.	Aku dengar kau kehilangan pekerjaanmu.	Aku dengar kamu kehilangan pekerjaanmu.	teg2ind
+awaké ngerti Tom bakal nindakké apa baé sing awaké perintahkan.	Kami tahu Tom akan melakukan apa saja yang kami perintahkan.	Kami tahu Tom akan menindak apapun yang kami perintahkan.	teg2ind
+Aja mung mangan iwak, mangan daging juga.	Jangan hanya makan ikan, makan daging juga.	Jangan hanya makan ikan, makan daging juga.	teg2ind
+Tom kuwé wong sarjana arus kuat.	Tom adalah seorang sarjana arus kuat.	Tom adalah seorang sarjana arus kuat.	teg2ind
+Karo seneng ati nyong bakal teka.	Dengan senang hati saya akan datang.	Dengan senang hati saya akan datang.	teg2ind
+Tom katoné lagi sedih.	Tom terlihat seperti sedang sedih.	Tom terlihat sedih.	teg2ind
+kiyé wis neng luar batas kemampuane nyong.	Ini sudah diluar batas kemampuanku.	Ini sudah di luar batas kemampuan saya.	teg2ind
+Ngandhani nyong tentang rencanamu.	Beritahu aku tentang rencanamu.	Beritahukan aku tentang rencanamu.	teg2ind
+Nyong berharap nyong bakal bertahan urip.	Aku harap aku akan bertahan hidup.	Aku harap aku akan bertahan hidup.	teg2ind
+Tom lagi berusaha ora ngguyu.	Tom sedang berusaha untuk tidak tertawa.	Tom sedang berusaha untuk tidak tertawa.	teg2ind
+Nyong péngin ketemu kowen.	Saya ingin menjumpai kamu.	Aku ingin bertemu denganmu.	teg2ind
+Dudu mung nyong waé sing mikir yèn Tom dudu wong apik.	Bukan cuma aku saja yang berpikir bahwa Tom bukanlah orang yang baik.	Bukan hanya aku saja yang berpikir bahwa Tom bukan orang baik.	teg2ind
+Adohi bocah-bocah sekang kolam.	Jauhkan anak-anak dari kolam.	Menjauhlah anak-anak dari kolam.	teg2ind
+Mandegna dolanan kuwé.	Berhenti memainkan itu.	Hentikan bermain itu.	teg2ind
+Tom nggawé alesan nggo telaté.	Tom membuat alasan atas keterlambatannya.	Tom membuat alasan untuk telatnya.	teg2ind
+Waktune mangan.	Saatnya makan.	Waktumu makan.	teg2ind
+dhéwék tangi pas subuh.	Kami bangun saat subuh.	Kami bangun pada saat subuh.	teg2ind
+Basa Inggris lewih angél nggo nyong tinimbang matematika.	Bahasa Inggris lebih sulit bagiku daripada matematika.	Bahasa Inggris lebih sulit bagi saya daripada matematika.	teg2ind
+Tom mersiapna mangan bengi neng dapur.	Tom mempersiapkan makan malam di dapur.	Tom menyiapkan makan malam di dapur.	teg2ind
+dhéwéké péngén mbantu batir-batiré.	Dia ingin membantu teman-temannya.	Dia ingin membantu teman-temannya.	teg2ind
+Atis.	Dingin.	Atis.	teg2ind
+Apa kabèhane apikapik baé.	Apa semuanya baikbaik saja.	Apa semuanya baikbaik saja.	teg2ind
+Apa sekabèhane apikapik baé.	Apa semuanya baikbaik saja.	Apa semuanya baikbaik saja.	teg2ind
+Apa kabèhane orapapa.	Apa semuanya baikbaik saja.	Apakah semuanya tidak apa-apa.	teg2ind
+Tom kuwé kanca apiké Mary.	Tom adalah teman baik Mary.	Tom adalah seorang kawan baik Mary.	teg2ind
+ndéan kowen berusaha patia atos.	Mungkin kamu berusaha terlalu keras.	Mungkin kamu berusaha terlalu keras.	teg2ind
+Nyong setuju karo pendapate kowen.	Saya setuju dengan pendapat kamu.	Aku setuju dengan pendapatmu.	teg2ind
+Petugas Bea karo Cukai meriksa kotak-kotak.	Petugas Bea dan Cukai memeriksa kotak-kotak.	Petugas Bea dan Cukai melakukan pemeriksaan kotak-kotak.	teg2ind
+Jepang lagi nyoba ngatasi wong-wong tuwa sing akéh.	Jepang berusaha mengatasi penuaan pada populasinya.	Jepang sedang mencoba mengatasi orang-orang tua yang banyak.	teg2ind
+Nyong nduwé kamus.	Aku punya kamus.	Aku memiliki sebuah kamus.	teg2ind
+Nyong nemu siji dolar neng ndalan.	Saya menemukan satu dolar di jalan.	Aku menemukan satu dolar dalamForalan.	teg2ind
+Apa kowen pernah ketemu dhéwéké sadurungé.	Apa kau pernah bertemu dengannya sebelumnya.	Apa kau pernah bertemu dengannya sebelumnya.	teg2ind
+Nyong seneng kowen nikmati.	Saya senang Anda menikmatinya.	Aku senang kamu menikmatinya.	teg2ind
+dhéwéké ora nemu bome.	Mereka tidak menemukan bomnya.	Dia tidak menemukan bosnya.	teg2ind
+Nyong ora sanggup blanja neng toko sing larang kaya kuwé.	Aku tidak sanggup belanja di toko semahal itu.	Aku tidak sanggup berbelanja di toko yang mahal seperti itu.	teg2ind
+Tom ora pernah mberitahu sapa baé tentang apa sing terjadi.	Tom tidak pernah memberitahu siapapun tentang apa yang terjadi.	Tom tidak pernah memberitahu siapa pun tentang apa yang terjadi.	teg2ind
+Nyong pan ketemu karo dhéwéké neng kana.	Saya akan bertemu dengannya di sana.	Aku akan bertemu dengannya di sana.	teg2ind
+Guyonmu ora lucu.	Lelucon Anda tidak lucu.	Leluconmu tidak lucu.	teg2ind
+Tom luwih apik dina kiyé.	Tom jauh lebih baik hari ini.	Tom jauh lebih baik hari ini.	teg2ind
+Umahé adoh sukang stasiun.	Rumahnya jauh dari stasiun.	Rumahnya jauh dari stasiun.	teg2ind
+Nyong takon maring dhéwéké apa dhéwéké ngerti alamat kiyé.	Aku bertanya padanya apakah ia tahu alamat ini.	Saya bertanya kepada dia apa dia mengetahui alamat ini.	teg2ind
+Wis ping pira kowén nonton film kuwé ?	Sudah berapa kali kamu menonton film itu?	Sudah berapa kali kamu menonton film itu?	teg2ind
+Perahu dayung kuwé wis akèh wong.	Perahu dayung itu sudah terlalu banyak orang.	Perahu dayung itu sudah banyak orang.	teg2ind
+Ana sesuatu sing kowen bakal nyong lakoni?	Ada sesuatu yang kamu ingin aku lakukan?	Ada sesuatu yang kau akan kulakukan?	teg2ind
+Rencanane sapa kiyé.	Rencana siapakah ini.	Rencana siapa ini.	teg2ind
+Musim panas kiyé akéh udan mudun.	Musim panas ini banyak turun hujan.	Musim panas ini banyak hujan turun.	teg2ind
+Nyong demam.	Saya demam.	Aku demam.	teg2ind
+Tom ngira Mary katon seneng banget.	Tom mengira Mary terlihat sangat senang.	Tom mengira Mary terlihat sangat bahagia.	teg2ind
+dhéwéké pada ngomong dhéwéké seneng.	Mereka berkata bahwa mereka bahagia.	Mereka berbicara dengan bahagia.	teg2ind
+Nyong nulis surat nggo anak wadonku.	Aku menulis surat untuk putriku.	Aku menulis surat untuk anak perempuanku.	teg2ind
+Tom kuduné ana neng kéné.	Tom seharusnya ada di sini.	Tom seharusnya berada di sini.	teg2ind
+Laka hal sing bisa nggawé jengkel.	Tidak ada hal yang bisa membuatnya marah.	Tidak ada hal lain yang bisa membuatmu marah.	teg2ind
+Nyong butuh saran.	Aku membutuhkan saran.	Aku butuh saran.	teg2ind
+Tolong tulis alamat karo nomor kontaké sampéyan neng kene.	Tolong tulis alamat dan nomor kontak Anda di sini.	Tolong tulis alamat dan nomor kontak Anda di sini.	teg2ind
+Nyong percaya karo kowen.	Aku percaya padamu.	Aku percaya padamu.	teg2ind
+Kuncine ketemu.	Kuncinya ketemu.	Kuncinya bertemu.	teg2ind
+Apa kiyé sebuah kebetulan.	Apakah ini sebuah kebetulan.	Apa ini sebuah kebetulan.	teg2ind
+dhéwék dudu perokok.	Kami bukan perokok.	Kami bukan perokok.	teg2ind
+Sepuluh taun kuwé waktu sing sué nggo nonggoni.	Sepuluh tahun adalah waktu yang lama untuk menunggu.	Sepuluh tahun adalah waktu yang lama untuk menunggu.	teg2ind
+Penolakan kuwé nglarani.	Penolakan itu menyakitkan.	Penolakan itu menyakit.	teg2ind
+Nyong njelajahi bukit.	Aku menapaki bukit.	Aku menaiki bukit.	teg2ind
+dhéwéké ngunjugi bojoné sing dipenjara.	Dia mengunjungi suaminya yang dipenjarakan.	Ia mengunjuhi istrinya yang dipenjara.	teg2ind
+Nyong ora gelem ndeleng Tom laranen.	Aku tidak mau melihat Tom tersakiti.	Aku tidak mau melihat Tom sakit.	teg2ind
+Datané acanacan ora akurat.	Datanya sama sekali tidak akurat.	Datanya sama sekali tidak akurat.	teg2ind
+Nyong ora ngerti apa sing Tom omongna maring Mary.	Aku tidak tahu apa yang Tom katakan pada Mary.	Aku tidak tahu apa yang Tom katakan pada Mary.	teg2ind
+dhéwéké nolong nyong.	Dia menolongku.	Dia menolongku.	teg2ind
+dhéwéké nolongi nyong.	Dia menolongku.	Dia menolongku.	teg2ind
+dhéwéké ayu.	Dia cantik.	Dia cantik.	teg2ind
+Laka resikoresiko kesehatan.	Tidak ada resikoresiko kesehatan.	Tidak ada risikoresiko kesehatan.	teg2ind
+Tom kuwé bahaya.	Tom itu berbahaya.	Tom itu berbahaya.	teg2ind
+Apa dhéwék diolihna nganggo lift?	Apakah kita diperbolehkan menggunakan lift?	Apakah kita diperbolehkan menggunakan lift?	teg2ind
+dhéwék wis nyambut gawé tenanan nang proyek kiyé.	Kami telah bekerja keras pada proyek ini.	Kami telah bekerja keras dalam proyek ini.	teg2ind
+dhéwéké pada lunga luwih cepet.	Mereka pergi lebih awal.	Mereka pergi lebih awal.	teg2ind
+Tom nyiram toilet.	Tom menyiram toilet.	Tom menyiram toilet.	teg2ind
+Sekabèhe nyicipi panganane.	Semuanya mencicipi makanannya.	Semuanya mencicipi makanannya.	teg2ind
+dhéwéké wedi kucing.	Dia takut kucing.	Dia takut kucing.	teg2ind
+Nyong nduwé adi tiri.	Saya punya adik tiri.	Saya punya adik tiri.	teg2ind
+Sewong ngetuk lawang.	Seseorang mengetuk pintu.	Satu orangtuk pintu.	teg2ind
+Toko kopi lokal wis diganti karo Starbucks.	Toko kopi lokal telah digantikan dengan Starbucks.	Toko kopi lokal sudah diganti dengan Starbucks.	teg2ind
+kowen ora sadar dhéwéké metu sing kamar?	Kamu tidak menyadari kami keluar dari kamar?	Apa kamu tidak menyadari dia keluar dari kamar?	teg2ind
+Tom ora péngén Mary nyekel.	Tom tidak ingin Mary menyentuhnya.	Tom tidak ingin Mary marah.	teg2ind
+Asu kuwi ndelik saben ono kilat nyamber.	Anjing itu bersembunyi tiap kali kilat menyambar.	Anjing itu menyambar setiap pagi ketika aku terkena nyamber.	teg2ind
+Tom kepéngin ngentekna wektu karo Mary.	Tom ingin menghabiskan sedikit waktu berdua dengan Mary.	Tom ingin menghabiskan waktunya dengan Mary.	teg2ind
+Wis pira sué kowen nang luar negri?	Sudah berapa lama Anda di luar negeri?	Sudah berapa lama kamu di luar negeri?	teg2ind
+Tom nyoba njagani Mary.	Tom mencoba untuk melindungi Mary.	Tom mencoba menjaga Mary.	teg2ind
+Nyong nang kéné nggo mbantu sebeneré.	Aku di sini untuk membantumu sebenarnya.	Saya di sini untuk membantu sebisanya.	teg2ind
+Apa kowen wis mangan.	Apakah kamu sudah makan.	Apa kau sudah makan.	teg2ind
+Pernah maring Meksiko.	Pernah ke Meksiko.	Pernah ke Meksiko.	teg2ind
+Ora bisa.	Tak bisa.	Tidak bisa.	teg2ind
+Tom mlayu balik maring alas.	Tom berlari kembali ke hutan.	Tom berlari pulang ke hutan.	teg2ind
+dhéwéké kabèh aman neng kéné.	Mereka akan aman di sini.	Mereka semua aman di sini.	teg2ind
+kiyé kamare nyong.	Ini adalah kamarku.	Ini kamarku.	teg2ind
+kuwé sama sekali ora menarik.	Itu sama sekali tidak menarik.	Itu sama sekali tidak menarik.	teg2ind
+kuwé wis gampang dilakukna.	Itu sangat mudah dilakukan.	Itu sudah mudah dilaksanakan.	teg2ind
+Nyong penasaran apa sing Tom lakukna nang kené.	Aku penasaran apa yang Tom lakukan di sini.	Aku penasaran apa yang Tom lakukan di sini.	teg2ind
+Peraturané kudu dipatuhi.	Peraturannya harus dipatuhi.	Peraturan harus dipatuhi.	teg2ind
+Nyong mikire Tom kuduné netep.	Aku pikir Tom harus tetap tinggal.	Aku pikir Tom harus tinggal.	teg2ind
+Tolong belok kanan.	Tolong belok kanan.	Tolong belok kanan.	teg2ind
+Monggoh njagong.	Silakan duduk.	Silakan duduk.	teg2ind
+Kapan terakhir kali kowen nari?	Kapan terakhir kali kamu menari?	Kapan terakhir kali kamu berdansa?	teg2ind
+Bintang sing ora keetung berkerlapan neng langit.	Bintang yang tak terkian berkerlapan di langit.	Bintang yang tidak terhitung berkerlapan di langit.	teg2ind
+dhéwéké ésih durung ana.	Dia masih belum ada.	Dia masih belum ada.	teg2ind
+Tom katon syok.	Tom terlihat syok.	Tom terlihat syok.	teg2ind
+Apa ana sesuatu sing bisa nyong lakukna kanggo kowen?	Apakah ada sesuatu yang bisa saya lakukan untuk Anda?	Apakah ada sesuatu yang bisa saya lakukan untuk Anda?	teg2ind
+Laka sing terjadi.	Tak ada yang terjadi.	Tidak ada yang terjadi.	teg2ind
+Tom katon ora tertarik.	Tom terlihat tidak tertarik.	Tom sepertinya tidak tertarik.	teg2ind
+Tom wis cukup kooperatif seadoh kié.	Tom sudah cukup kooperatif sejauh ini.	Tom sudah cukup kooperatif sejauh ini.	teg2ind
+Miturut kowen, saka kené tekan Tokyo butuh wektu pira jamé?	Menurutmu dari sini sampai Tokyo akan memakan waktu berapa lama?	Menurutmu, dari sini sampai Tokyo membutuhkan waktu beberapa jam?	teg2ind
+Nyong lunga metu nggo jalanjalan.	saya pergi keluar untuk jalanjalan.	Aku pergi keluar untuk jalan-jalan.	teg2ind
+mayoritas pekerja jepang berencana nggo mengambil libur musim panas luwih dari tiga hari berturut-turut.	Mayoritas pekerja Jepang berencana untuk mengambil libur musim panas lebih dari tiga hari berturut-turut.	mayoritas pekerja jepang berencana untuk mengambil libur musim panas lebih dari tiga hari berturut-turut.	teg2ind
+dhéwéké lumayan nyenengi.	Mereka lumayan menyenangkan.	Dia lumayan menyenangkan.	teg2ind
+Tom mangan luwih akèh es krim daripada nyong.	Tom memakan lebih banyak es krim daripada aku.	Tom makan lebih banyak es krim daripada aku.	teg2ind
+Njagong neng ndi sing kowen seneng.	Duduklah di manapun yang kau sukai.	Duduklah di mana yang kamu suka.	teg2ind
+Rotine terlalu manis.	Kuenya terlalu manis.	Kuemu terlalu manis.	teg2ind
+Tom ngrasa lara sing ora mandeg-mandeg.	Tom merasakan sakit yang tidak ada hentihentinya.	Tom merasa sakit yang tidak berhenti.	teg2ind
+Nyong ora nduwé mobil.	Saya tidak memiliki mobil.	Aku tidak punya mobil.	teg2ind
+Nyong pan méin kowen kiyé liontin kiyé.	Aku akan memberimu liontin ini.	Aku akan memberimu ini liontin ini.	teg2ind
+Dheweké kuwi wong apik, nanging saktenané, dhèwèké ora pinter tenan.	Dia adalah orang yang baik, tetapi sesungguhnya, dia tidak terlalu pandai.	Dia adalah orang baik, padahal dia tidak pintar sekali.	teg2ind
+Apa nyong olih nyilih kamusé kowen.	Apakah aku boleh meminjam kamusmu?	Bolehkah aku meminjam kamusku.	teg2ind
+Apa nyong olih nyilih kamusé kowen.	Apakah saya boleh meminjam kamus Anda?	Bolehkah aku meminjam kamusku.	teg2ind
+Tom lagi nembang miki.	Tom sedang bernyanyi tadi.	Tom sedang bernyanyi tadi.	teg2ind
+Ana kebutuhan mepet sing sistem anyar.	Ada kebutuhan mendesak akan sistem baru.	Ada kebutuhan cepat dari sistem baru.	teg2ind
+dhéwéké kepala sekang departemen pemasaran.	Dia kepala dari departemen pemasaran.	Dia kepala dari departemen pemasaran.	teg2ind
+Sebaiké dhéwéké neng umah karo ndeleng tipi.	Sebaiknya kita di rumah dan menonton televisi.	Sebaiknya dia di rumah dan melihat televisi.	teg2ind
+kuwé penting.	Itu penting.	Itu penting.	teg2ind
+Katoné sepur ora bakal teka pas wektu.	Sepertinya kereta tidak akan datang tepat waktu.	Kereta tidak akan datang tepat waktu.	teg2ind
+Akhir-akhir kiyé cuacané ora apik.	Akhir-akhir ini cuacanya buruk.	Akhir-akhir ini cuacanya buruk.	teg2ind
+Tom ngomong dhéwéké weruh arané pada daftar.	Tom berkata dia melihat namanya pada daftar.	Tom bilang dia melihat namanya pada daftar.	teg2ind
+gagian, atau kowen bakal terlambat.	Cepatlah, atau kau akan terlambat.	Cepatlah, atau kau akan terlambat.	teg2ind
+Neng ndi umahe padhene kowen.	Di mana pamanmu tinggal.	Di mana rumahnya pamanmu.	teg2ind
+Mari liren dan nginung kopi.	Mari istirahat dan minum kopi.	Mari pelan dan minum kopi.	teg2ind
+Tom ngehasilna luwih akéh dhuwit ketimbang Mary.	Tom menghasilkan lebih banyak uang ketimbang Mary.	Tom menghasilkan lebih banyak uang ketimbang Mary.	teg2ind
+Tom kuwé pembunuh.	Tom seorang pembunuh.	Tom adalah seorang pembunuh.	teg2ind
+Umah kuwé gedhé.	Rumah itu besar.	Rumah itu besar.	teg2ind
+Dadi kowen nyerah bener.	Jadi kamu menyerah benar.	Jadi kamu menyerah benar.	teg2ind
+dhéwéké klalen ngunci lawang.	Mereka lupa mengunci pintu.	Dia lupa mengunci pintu.	teg2ind
+Tolong jawab nggo bahasa Prancis.	Tolong jawab dalam bahasa Prancis.	Tolong jawab untuk bahasa Prancis.	teg2ind
+Tom kudu mudunaken ekspektasiné.	Tom perlu menurunkan ekspektasinya.	Tom harus turunkan ekspektsinya.	teg2ind
+Bapa nyong wis mati rong taun disit.	Ayah saya meninggal dua tahun yang lalu.	Ayahku sudah meninggal dua tahun lalu.	teg2ind
+Tom nduwé akéh kenalan nanging konco mung sithik.	Tom punya banyak kenalan tapi sedikit teman.	Tom punya banyak kenalan namun temannya hanya sedikit.	teg2ind
+Nyong péngin jus jeruk.	Saya ingin jus jeruk.	Aku mau jus jeruk.	teg2ind
+Tom ora tau lali ngirim kado ulang tahun kanggo bapake.	Tom tidak pernah lupa mengirim hadiah ulang tahun pada ayahnya.	Tom tidak pernah lupa mengirim kado ulang tahun untuk ayahnya.	teg2ind
+Negosiasine dibatalna.	Negosiasinya dibatalkan.	Negosinya dibatalkan.	teg2ind
+Tulung dekena nyong kartu kreditmu.	Tolong berikan saya kartu kreditmu.	Tolong berikan aku kartu kreditmu.	teg2ind
+Tom ora manjng diundang neng pesta.	Tom tidak lagi diundang ke pesta.	Tom tidak masuk diundang untuk pesta.	teg2ind
+dhéwéké ndeleng neng nduwur langit.	Ia melihat ke atas langit.	Dia melihatnya di atas langit.	teg2ind
+Nyong bakal apik-apik baé ngésuk.	Aku akan baikbaik saja besok.	Aku akan baikbaik saja besok.	teg2ind
+Lamaran Tom ora diterima.	Lamaran Tom tidak diterima.	Lamaran Tom tidak diterima.	teg2ind
+Apa kowen ngikuti perkembangane.	Apa kau mengikuti perkembangannya.	Apa kamu mengikuti perkembangannya.	teg2ind
+Nyong péngin mati.	Aku ingin mati.	Aku ingin mati.	teg2ind
+Sepira duwur kowen.	Seberapa tinggi kamu.	Seberapa tinggi kamu.	teg2ind
+péngin nginung kopi.	Ingin minum kopi.	Dia ingin minum kopi.	teg2ind
+kiyé alami.	Ini alami.	Ini alami.	teg2ind
+Tali sepatuné nyong nyangkut neng eskalator.	Tali sepatuku tersangkut di eskalator.	tali sepatuku tersangkut di eskalator.	teg2ind
+Tim kuwé nduwé kesempatan cilik nggo menang.	Tim itu memiliki kesempatan yang kecil untuk menang.	Tim itu memiliki kesempatan kecil untuk menang.	teg2ind
+Nyong pan njukut mobilé nyong.	Aku akan mengambil mobilku.	Aku akan mengambil mobilku.	teg2ind
+Tenang baé.	Tenanglah.	Tenang aja.	teg2ind
+dhéwék mesti nduwé kekurangan.	Kita semua pasti punya kesalahan.	Kita pasti punya kekurangan.	teg2ind
+Perpustakaan sekolahan dhéwék cilik, tapi ésih anyar.	Perpustakaan sekolah kami kecil, tetapi masih baru.	Maklum sekolah kami kecil, tapi masih baru.	teg2ind
+dhéwéké gampang nemen jengkel.	Dia sangat mudah marah.	Dia mudah sekali marah.	teg2ind
+dhéwéké gampang nemen jengkel.	Dia mudah sekali marah.	Dia mudah sekali marah.	teg2ind
+Banyuné wis cukup anget nggo renang.	Airnya sudah cukup hangat untuk berenang.	Airnya sudah cukup hangat untuk berenang.	teg2ind
+Mung mbok nyong sing bener-bener ngerti nyong.	Hanya ibuku yang benar-benar mengerti aku.	Hanya mungkin aku yang benar-benar mengerti aku.	teg2ind
+Sayang nemen.	Sayang sekali.	Sayang sekali.	teg2ind
+Emaneman nemen.	Sayang sekali.	Mengerikan sekali.	teg2ind
+Nyong mikire kowen kena flu.	Saya kira Anda terkena flu.	Aku pikir kamu terkena flu.	teg2ind
+Sapapun bisa nglakokna.	Siapapun bisa melakukannya.	Siapa pun bisa melakukan itu.	teg2ind
+kowen nduwé akèh waktu.	Kau punya banyak waktu.	Kamu punya banyak waktu.	teg2ind
+Tom nduwé gaji sing lumayan.	Tom punya gaji yang lumayan.	Tom punya gaji yang cukup.	teg2ind
+dhéwék apik-apik baé.	Kami baikbaik saja.	Kami baikbaik saja.	teg2ind
+Nyong ora ngerti nang ndi kuniné nyong.	Aku tidak tahu di mana kunciku.	Aku tidak tahu di mana aku berada.	teg2ind
+kowen karo Tom nduwé akèh kesamaan.	Kamu dan Tom punya banyak kesamaan.	Kamu dan Tom punya banyak kesamaan.	teg2ind
+Tom enggal selalu seneng.	Tom hampir selalu bahagia.	Tom hampir selalu bahagia.	teg2ind
+Dompete dhéwéké dicolong.	Dompetnya dicuri.	Dompetnya dicuri.	teg2ind
+peningkatan kendaraan bermotor sing mendadak mengakibatkan menambahnya jumlah kecelakaan.	Peningkatan kendaraan bermotor yang mendadak mengakibatkan menambahnya jumlah kecelakaan.	peningkatan kendaraan bermotor yang mendadak mengakibatkan bertambahnya jumlah kecelakaan.	teg2ind
+Lakukena carané kowen dhéwéké nék kowen ora seneng carané nyong.	Lakukan caramu sendiri kalau kamu tidak menyukai caraku.	Lakukan caramu jika kamu tidak menyukai caraku.	teg2ind
+Nyong pan ora pernah klalen raine Tom.	Aku tidak akan pernah melupakan wajah Tom.	Aku akan tidak akan pernah lupa rasa Tom.	teg2ind
+Sekolah mulai senin ngarep.	Sekolah mulai Senin depan.	Sekolah mulai bersekolah pada Senin depan.	teg2ind
+Wingine, pakdhé nyong mati gegara kanker weteng.	Kemarin, pamanku meninggal karena kanker perut.	Kemarin, paket saya mati karena kanker perut.	teg2ind
+Apa kowen weruh pertandingan kuwé.	Apa kamu melihat pertandingan itu.	Apa kamu melihat pertandingan itu.	teg2ind
+Matikena televisine, nyong ora bida berkonsentrasi.	Matikan televisinya. Aku tidak bisa berkonsentrasi.	Matikan televisinya, saya tidak bida berkonsentrasi.	teg2ind
+Sawetara tukang kebon ngopeni kembang azalea neng taman.	Beberapa tukang kebun merawat bunga azalea in taman.	Beberapa tukang kebun menangkap bunga azalea di taman.	teg2ind
+Tom mulai muduni tanggané.	Tom mulai menuruni tangganya.	Tom mulai menuruni tangganya.	teg2ind
+Nganggo sepatu sing paling apik.	Pakailah sepatu yang paling bagus.	Menggunakan sepatu yang paling bagus.	teg2ind
+Pira jumlah anaké kowen?	Berapa jumlah anak Anda?	Berapa jumlah anakmu?	teg2ind
+Dina kiyè sampeyan bisa mangan sakarepé sampeyan.	Hari ini Anda bisa makan sebanyak yang Anda inginkan.	Hari ini Anda bisa makan dari hadapan anda.	teg2ind
+Nyong luih milih tetep nang umah akhir pekan kié.	Aku lebih memilih tetap berada di rumah akhir pekan ini.	Aku lebih memilih tinggal di rumah akhir pekan ini.	teg2ind
+méin nyong sesuatu nggo dipangan.	Berikan aku sesuatu untuk dimakan.	Beri aku sesuatu untuk dimakan.	teg2ind
+kiyé selai gawean umah.	Ini adalah selai buatan rumah.	Ini adalah selai pekerjaan rumah.	teg2ind
+Nyong wis rampung nyirami kembang-kembangé.	Aku sudah selesai menyirami bunga-bunganya.	Aku sudah selesai mengemudikan bungabunganya.	teg2ind
+dhéwéké ora lunga metu, tapi njagong.	Dia tidak pergi keluar, tetapi duduk.	Dia tidak pergi keluar, tapi duduk.	teg2ind
+Tom biasané teka ngunjungi dhéwéké setiap musim panas.	Tom biasanya datang mengunjungi kami setiap musim panas.	Tom biasanya datang mengunjunginya setiap musim panas.	teg2ind
+dhéwéké ngain nyong garem.	Dia memberiku garam.	Dia memberikanku garam.	teg2ind
+Arah panah nunjukna dalan sing kudu dikekalahan kuwé ngancurna dhéwéké nemen.	Arah panah menunjukkan jalan yang harus diKekalahan itu sangat menghancurkan dia.	Arah nah menunjukkan jalan yang harus dikekalahan itu sangat merusaknya.	teg2ind
+Nyong seneng coklat.	Saya suka coklat.	Aku suka coklat.	teg2ind
+dhéwéké nyimpeni ébén bisa didenggo nko.	Dia menyimpannya agar bisa digunakan nanti.	Dia berharap agar bisa digunakan nanti.	teg2ind
+Padamna kabèh lilin neng ndhuwur kué ulang tahun sak ambegan.	Tiup semua lilin di atas kue ulang tahun dalam sekali tiup.	Padamkan semua jalan di atas itu ulang tahun setiap pagi.	teg2ind
+dhéwéké ésih jengkel.	Dia masih marah.	Dia masih marah.	teg2ind
+saat ayahku pensiun nanti, dia wis hampir 30 tahun bekerja.	Saat ayahku pensiun nanti, dia sudah hampir 30 tahun bekerja.	Saat ayahku pensiun nanti, dia sudah hampir 30 tahun bekerja.	teg2ind
+Nyong matur kesuwun nemen karo bantuan sampeyan.	Saya sangat berterimakasih atas bantuan Anda.	Aku sangat berterima kasih atas bantuanmu.	teg2ind
+Senjane indah ya.	Senja yang indah ya.	Senjanya indah ya.	teg2ind
+Buku kuwé warna abang.	Buku itu berwarna merah.	Buku itu warna merah.	teg2ind
+Aku wis nyobani.	Aku sudah mencobanya.	Aku sudah mencobanya.	teg2ind
+Nyong ora pernah maring Eropa.	Aku belum pernah ke Eropa.	Aku tidak pernah ke Eropa.	teg2ind
+Nyong tuku topi toko kuwe.	Aku membeli topi di toko itu.	Aku membeli topi toko itu.	teg2ind
+Nyong wedi kucing.	Aku takut kucing.	Saya takut kucing.	teg2ind
+Omongna selamet tinggal.	Ucapkan selamat tinggal.	Katakan selamet tinggal.	teg2ind
+Ana tempat belanjaan sing perek kéné.	Ada tempat perbelanjaan di dekat sini.	Ada tempat belanjaan yang dekat ini.	teg2ind
+dhéwéké njaluk sepura merga wis nyinggung dhéwéké.	Dia meminta maaf karena telah menyinggungnya.	Dia meminta maaf karena telah menyinggungnya.	teg2ind
+Anjlog.	Lompat.	Anjlok.	teg2ind
+Anjlog.	Loncat.	Anjlok.	teg2ind
+Tulung weikna aku apabaé nggo nginung	Tolong berikan saya sesuatu untuk diminum.	Tolong berikan aku apa saja untuk diminum	teg2ind
+Tom ngunjungi Australia pas musim panas wingi.	Tom mengunjungi Australia musim panas kemarin.	Tom mengunjungi Australia pada musim panas lalu.	teg2ind
+Olih ora nyong dolanan piano.	Bolehkah aku memainkan pianonya.	Bolehkah aku bermain piano.	teg2ind
+Olih ora nyong dolanan piano.	Bisakah kau bermain piano.	Bolehkah aku bermain piano.	teg2ind
+kuwé sing lagi nyong golet.	Itu yang sedang kucari.	Itulah yang sedang saya cari.	teg2ind
+dhéwéké nyapa saben ésuk wektu mlebu sekolah.	Ia menyapanya setiap pagi saat dia memasuki gedung sekolah.	Dia menyapa setiap pagi saat masuk sekolah.	teg2ind
+kowen ora bisa dadi dokter.	Kamu tidak bisa menjadi seorang dokter.	Kamu tidak bisa menjadi dokter.	teg2ind
+Tom, Mary, karo John lagi ana nang pawon.	Tom, Mary, dan John sedang berada di dapur.	Tom, Mary, dan John sedang berada di dapur.	teg2ind
+Kabuté kandel nemen nganti nyong ora ngérti arep menyang endi.	Kabutnya begitu tebal sampai-sampai aku tidak tahu ke mana aku pergi.	Kabut tebal sekali sampai aku tidak akan pernah tahu kemana.	teg2ind
+dhéwéké bakal mangkat maring kanada.	Dia akan segera berangkat menuju ke Kanada.	Dia akan berangkat ke kanada.	teg2ind
+dhéwéké péngin tuku buku kuwé.	Dia ingin membeli buku tersebut.	Dia ingin membeli buku itu.	teg2ind
+Kucing bisa weruh sesuatu meski pas peteng.	Kucing bisa melihat sesuatu meski saat gelap.	Kucing bisa melihat sesuatu meskipun pada gelap.	teg2ind
+Apakah Tom kerja neng kéné.	Apakah Tom bekerja di sini.	Apakah Tom bekerja di sini.	teg2ind
+dhéwéké nekek karo bantal.	Ia mencekiknya dengan bantal.	Dia tercengang dengan bantal.	teg2ind
+Sepira suwéné waktu sing dibutuhna.	Berapa lama waktu yang dibutuhkan.	Berapa lama waktu yang dibutuhkan.	teg2ind
+dhéwéké puas karo hasilé.	Dia puas dengan hasilnya.	Dia puas dengan hasilnya.	teg2ind
+Apa kowen nduwé rencana maring luar negri.	Apa kamu berencana pergi ke luar negeri.	Apa kau memiliki rencana ke luar negeri.	teg2ind
+nék nesu, itung nganti papat. nék nesuné banget, sumpah.	Kalau marah, hitung sampai empat. Kalau sangat marah, menyumpah.	Kalau marah, itung sampai empat. Kalau sangat marah, mohon maaf.	teg2ind
+Pedih rasané weruh bocah-bocah sengsara merga keluwen neng Afrika.	Pedih rasanya melihat anak-anak yang menderita karena kelaparan di Afrika.	Pedih rasanya melihat anak-anak sengsara karena keluwen di Afrika.	teg2ind
+Metu.	Keluar.	Keluar.	teg2ind
+Nyong péngén dadi luih sing sekedar batir.	Saya ingin menjadi lebih dari sekedar teman.	Aku ingin menjadi lebih dari yang sekedar teman.	teg2ind
+Nyong pan telfon kowen engko.	Aku akan meneleponmu nanti.	Aku akan menghubungimu nanti.	teg2ind
+Mobil kuwé nabrak tembok.	Mobil itu menabrak dinding.	Mobil itu menabrak tembok.	teg2ind
+Setiap uwong bisa nggawe salah.	Setiap orang bisa berbuat salah.	Setiap orang bisa membuat kesalahan.	teg2ind
+Nyong pan teka nko.	Saya akan datang nanti.	Aku akan datang nanti.	teg2ind
+Nyong wis nulis telung surat.	Aku sudah menulis tiga surat.	Aku sudah menulis tiga surat.	teg2ind
+Nyong beranggapan bahwa Mary kuwé pacaré Tom.	Saya beranggapan bahwa Mary adalah pacarnya Tom	Aku beranggapan bahwa Mary adalah pacar Tom.	teg2ind
+Nyong beranggapan bahwa Mary kuwé pacaré Tom.	Saya beranggapan bahwa Mary adalah pacarnya Tom.	Aku beranggapan bahwa Mary adalah pacar Tom.	teg2ind
+Kepribe perasaane kowen Tom.	Bagaimana perasaanmu Tom.	Bagaimana perasaanmu Tom.	teg2ind
+Tom angél komunikasi nganggo basa Prancis.	Tom mengalami kesulitan saat berkomunikasi dalam bahasa Prancis.	Tom sulit komunikasi secara bahasa Prancis.	teg2ind
+Tom dolanan balang-balangan karo anak lanangé.	Tom bermain lempar-lemparan dengan anak laki-lakinya.	Tom bermain sepak bola dengan anak laki-lakinya.	teg2ind
+Sedurungé dhéwéké dadii, éndahna nyong takon suatu pertakonan.	Sebelum kita mulai, biarkan saya bertanya suatu pertanyaan.	Sebelum dia berdatangan, saya bertanya suatu pertanyaan.	teg2ind
+Sikilku ésih lara.	Kakiku masih sakit.	Kakiku masih sakit.	teg2ind
+Nyong ora bisa turu nyenyak merga njaba rame.	Aku tidak bisa tidur nyenyak karena di luar berisik.	Aku tidak bisa tidur nyenyak karena luar ramai.	teg2ind
+Apapun sing kowen omongna ora bakal dipercaya.	Apapun yang kau katakan tidak akan dipercaya.	Apapun yang kamu katakan tidak akan dipercaya.	teg2ind
+Aja ngomong.	Jangan berbicara.	Jangan katakan.	teg2ind
+Keadaan pasiené alon-alon mulé apik.	Keadaan pasiennya perlahan mulai membaik.	Keadaan pasiennya perlahan-lahan mutilasi.	teg2ind
+Tom ditembak karo dipateni.	Tom tertembak dan terbunuh.	Tom ditembak dan dibunuh.	teg2ind
+Tom ditembak karo dipateni.	Tom ditembak dan dibunuh.	Tom ditembak dan dibunuh.	teg2ind
+Tom ditembak karo dipateni.	Tom ditembak dan terbunuh.	Tom ditembak dan dibunuh.	teg2ind
+Italy kuwé negara sing paling apik.	Italy adalah negara yang paling indah.	Italy adalah negara yang paling baik.	teg2ind
+pimén cuaca wingi?	Bagaimana cuaca kemarin?	Bagaimana cuaca kemarin?	teg2ind
+Sampeyan péngin kopi segelas maning?	Anda ingin segelas kopi lagi?	Apakah Anda ingin kopi segelas lagi?	teg2ind
+dhéwék péngin ngomong karo kowen.	Kami ingin berbicara dengan Anda.	Kami ingin berbicara dengan Anda.	teg2ind
+Pengarang favoritmu sapa.	Pengarang favoritmu siapa.	Pengarang favoritmu siapa.	teg2ind
+kowen ora ngétung.	Kamu tidak menghitung.	Kamu tidak menghitung.	teg2ind
+kowen kuduné nglebokna duit kuwé maring jero brankas.	Kau seharusnya memasukkan uang tunai itu ke dalam brankas.	Kau harus memasukkan uang itu ke dalam brankas.	teg2ind
+dhéwéké mbisiki sesuatu padané.	Ia membisikkan sesuatu padanya.	Mereka memprioritaskan sesuatu.	teg2ind
+dhéwéké mbisikna sesuatu padané.	Ia membisikkan sesuatu padanya.	Mereka memprioritaskan sesuatu.	teg2ind
+Bisekangh sampéyan mbantu nyong nggawa koper-koper kiyé?	Bisakah Anda membantu saya membawa koper-koper ini?	Bisekangh Anda membantu saya membawa koper-koper ini?	teg2ind
+kiyé mesti tresna.	Ini pasti cinta.	Ini pasti jatuh cinta.	teg2ind
+Nyong ora yakin pimen carané ngucapna kata kuwé.	Saya tidak yakin bagaimana cara mengucapkan kata itu.	Aku tidak yakin bagaimana caranya mengucapkan katakata itu.	teg2ind
+Nyong kudu balik.	Aku harus pulang.	Aku harus kembali.	teg2ind
+Apa kiyé ndékéné kowen.	Apa ini milikmu.	Apa ini milikmu.	teg2ind
+Ora ana masalah.	Tidak ada masalah.	Tidak ada masalah.	teg2ind
+dhéwék ndaki Gunung Fuji musim panas taun mbiyèn.	Kami mendaki Gunung Fuji musim panas tahun lalu.	Kami mendaki Gunung Fuji musim panas tahun lalu.	teg2ind
+kiyé ora kaya sing nyong pengen.	Ini tidak seperti yang aku inginkan.	Ini tidak seperti yang saya pengendara.	teg2ind
+Laka sing bisa mandegna nyong.	Tidak ada yang bisa menghentikanku.	Tidak ada yang bisa menghentikanku.	teg2ind
+Laka sing bisa mandegna nyong.	Tak akan ada yang bisa menghentikanku.	Tidak ada yang bisa menghentikanku.	teg2ind
+Tom ngomong dhéwéké ora salah.	Tom berkata dia tidak bersalah.	Tom berkata dia tidak bersalah.	teg2ind
+Kepriben mangan bengi wingi.	Bagaimana makan malam kemarin.	Bagaimana makan malam kemarin.	teg2ind
+Nyong ora maning wedi asu.	Aku tidak lagi takut anjing.	Aku tidak lagi takut anjing.	teg2ind
+dhéwéké kuwé wong sing paling akhir sing péngin tak temoni.	Dialah pria terakhir yang ingin saya lihat.	Dia adalah orang yang paling akhir yang ingin kutemui.	teg2ind
+Nyong bakal ngaterna kowen sampé nang bandara.	Aku akan mengantarmu sampai ke bandara.	Aku akan mengantarkanmu sampai di bandara.	teg2ind
+Nyong ngerti nék kowén ésih mikirna nyong.	Aku tahu bahwa kau masih memikirkanku.	Aku tahu kalau kamu masih memikirkanku.	teg2ind
+Pulo dhéwéké ketutup es lan salju neng musim adhem.	Pulau itu tertutup es dan salju selama musim dingin.	Pulau itu tertutup oleh es dan salju dalam musim dingin.	teg2ind
+Apa kowen nduwé bir enteng.	Apa kalian punya bir ringan.	Apakah Anda memiliki bir gelap.	teg2ind
+Tom kuduné nutup cangkemé rapet rapet.	Tom seharusnya menutup mulutnya rapat.	Tom sebaiknya menutup mulutnyarapet.	teg2ind
+Srigala biasané ora nyerang manungsa.	Serigala biasanya tidak menyerang manusia.	Srigala biasanya tidak menyerang manusia.	teg2ind
+kowen isa neng kené terus, ning kudu meneng waé.	Kamu bisa di sini terus, asalkan kamu tetap diam.	Kamu bisa di sini terus, tapi kamu harus diam saja.	teg2ind
+kiyé film nggo lanang.	Ini adalah film untuk lakilaki.	Ini film untuk laki-laki.	teg2ind
+tom merasa persendiaané kaku setelah duduk lama dalam posisi sing sama.	Tom merasa persendiaanya kaku setelah duduk lama dalam posisi yang sama.	Tom merasa persendiaan kaku setelah duduk lama dalam posisi yang sama.	teg2ind
+Kongkon kabèh wong metu sing kéné.	Suruh semua orang keluar dari sini.	Disuruh semua orang keluar dari sini.	teg2ind
+Sinau sing rajin, maka kowen bakal berhasil.	Belajarlah dengan rajin, maka kau akan berhasil.	Belajar dengan rajin, maka kamu akan berhasil.	teg2ind
+Apa bener Tom ora seneng renang?	Apakah benar Tom tidak suka berenang?	Apa benar Tom tidak suka berenang?	teg2ind
+Nyong ora péngin urip selawase.	Aku tidak ingin hidup selamanya.	Aku tidak ingin hidup selamanya.	teg2ind
+Aja biarna apabaé ngalona dalané kowen.	Jangan biarkan apapun memperlambat jalanmu.	Jangan biarkan apa pun kau akan membiarkan jalanmu.	teg2ind
+Mbeké wingi nyong ngarti.	Baru kemarin aku mengetahuinya.	Baru kemarin aku tahu.	teg2ind
+dhéwéké nyukur wulu keleke.	Dia mencukur bulu ketiaknya.	Dia mencukur anjing liarnya.	teg2ind
+dhéwéké menangna medali silver.	Mereka memenangkan medali perak.	Dia menang medali silver.	teg2ind
+Nikita Khrushchev ana neng pucuké kekuwatane.	Nikita Khrushchev ada di puncak kekuatannya.	Nikita Khrushchev berada di puncak terkuatnya.	teg2ind
+Nyong kuduné ora nerobos lampu abang kuwé .	Aku seharusnya tidak menerobos lampu merah itu.	Aku seharusnya tidak menerobos lampu merah itu.	teg2ind
+Bapane nyong guru.	Ayah saya seorang guru.	Ayahku adalah seorang guru.	teg2ind
+dhéwéké ésih neng kéné.	Dia masih di sini.	Dia masih di sini.	teg2ind
+Nyong bisa nembang nggo bahasa Inggris.	Aku bisa menyanyikannya dalam bahasa Inggris.	Saya bisa bernyanyi untuk bahasa Inggris.	teg2ind
+Tom sing oantes olih penghargaan.	Tomlah yang pantas mendapatkan penghargaan.	Tom yang orantes mendapat penghargaan.	teg2ind
+Tom katoné nangis.	Tom kelihatannya menangis.	Tom terlihat menangis.	teg2ind
+Apa lagi udan.	Apa sedang hujan.	Apakah sedang turun hujan.	teg2ind
+Apa kowen péngin nyilih ndékéné nyong.	Apa kamu mau pinjam punyaku.	Apakah kamu mau meminjam milikku.	teg2ind
+Aja ngalaleni kuwé.	Jangan lupakan itu.	Jangan melakukannya.	teg2ind
+Neng ndi Stasiun keretane.	Ada di mana stasiun kereta apinya.	Ada di mana stasiun keretanya.	teg2ind
+Ana ngendi stasiun Keretane.	Ada di mana stasiun kereta apinya.	Ada di mana stasiun keretanya.	teg2ind
+Sangertiné nyong, musium kuwé tutup tiap dina senin.	Setahu aku, museum itu tutup setiap hari Senin.	Menurut saya, musium itu tutup setiap hari Senin.	teg2ind
+Tom netep selama pirang waktu.	Tom tinggal selama beberapa waktu.	Tom tinggal selama beberapa waktu.	teg2ind
+Tom ndéan ora ngerti yèn dhéwék nang kéné.	Tom mungkin tidak tahu jika kita di sini.	Tom mungkin tidak tahu kalau kita di sini.	teg2ind
+Tom memecahkan vas Ming sekang Cina milik Mary sing mahal.	Tom memecahkan vas Ming dari Cina milik Mary yang mahal.	Tom memecahkan Vas Ming dari Cina milik Mary yang mahal.	teg2ind
+Nyong ora nyangka Tom teka nang rapat.	Aku tidak menyangka Tom hadir dalam rapat.	Saya tidak menyangka Tom datang ke rapat.	teg2ind
+Nyong berharap kowen seneng-seneng.	Aku harap kalian bersenangsenang.	Aku harap kau bersenangsenang.	teg2ind
+Tom ngomong kabèh wong nglakokna kuwé.	Tom mengatakan semua orang melakukannya.	Tom menyebut semua orang melakukan itu.	teg2ind
+Tom ngrebut buku kuwé sekang Mary.	Tom merebut buku itu dari Mary.	Tom merebut buku itu dari Mary.	teg2ind
+Kurang luwih kaya kuwé.	Kurang lebih seperti itu.	Kurang lebih seperti itu.	teg2ind
+TVne nyala sepanjang bengi.	Televisi menyala sepanjang malam.	TVnya menyala sepanjang malam.	teg2ind
+Akèh wektu karo biaya wis kakèhan kanggo nggawé mesin kuwi.	Banyak waktu dan biaya telah dihabiskan untuk membuat mesin itu.	Banyak waktu dengan biaya sudah diberikan untuk membuat mesin tersebut.	teg2ind
+Ora ana dalan sing gampang nggo sinau.	Tidak ada jalan yang mudah untuk belajar.	Tidak ada jalan yang mudah untuk belajar.	teg2ind
+Tom ngangkat kotak karo ndeleng isine.	Tom mengangkat kotak dan melihat isinya.	Tom mengangkat kotak dan melihat isinya.	teg2ind
+dhéwék olih akèh udan musim panas kiyé.	Kita dapat banyak hujan musim panas ini.	Kami mendapat banyak hujan musim panas ini.	teg2ind
+Nyong kuwé penata buku.	Aku seorang penata buku.	Aku adalah sebuah penata buku.	teg2ind
+Tom narik lawang anjog ketutup karo dikunci.	Tom menarik pintu hingga tertutup dan menguncinya.	Tom menarik pintu hingga tertup dengan terkunci.	teg2ind
+Nyong ora nduga nék kuwé sing bakal kejadian.	Aku tidak menduga kalau itu yang akan terjadi.	Aku tidak menduga kalau itu yang akan terjadi.	teg2ind
+Aktor kuwé mati pas puncaké populer.	Aktor itu meninggal di puncak popularitasnya.	Aktor itu mati pada puncak popular.	teg2ind
+Pime cuaca dina kiyé.	Bagaimana cuaca hari ini.	Bagaimana cuaca hari ini.	teg2ind
+Tom kélingan kapan terakhur kali dhéwéké weruh Mary.	Tom ingat kapan terakhir kali dia melihat Mary.	Tom ingat kapan tertabrak sungai ketika ia melihat Mary.	teg2ind
+Apa kiyé gambar sing miki.	Apakah ini gambar yang tadi.	Apa ini adalah gambar yang tadi.	teg2ind
+Wow wis suwé nemen.	WOW sudah sekian lama.	Wow sudah lama sekali.	teg2ind
+Salju mudun sedawane bengi.	Salju turun sepanjang malam.	Salju turun sepanjang malam.	teg2ind
+dhéwéké senenge telat.	Dia suka terlambat.	Dia selalu terlambat.	teg2ind
+Nyong temenan mung péngin lunga.	Aku benar-benar cuma ingin pergi.	Aku serius hanya ingin pergi.	teg2ind
+dhewek ora péngin dadi sing terakhir ning kana.	Kami tidak ingin menjadi yang terakhir di sana.	Kami tidak ingin menjadi yang terakhir di sana.	teg2ind
+Nyong pikir nginungan atis.	Aku pikir jawabanmu benar.	Aku pikir minuman dingin.	teg2ind
+Tolong nganggo sepatune kowen.	Tolong kenakan sepatu Anda.	Tolong mengenakan sepatu Anda.	teg2ind
+Tom berterima kasih atas hadiah sing nyong méin.	Tom berterima kasih atas hadiah yang aku berikan padanya.	Tom berterima kasih atas hadiah yang aku berikan.	teg2ind
+Nyong kudu njaga rahasiane.	Saya harus menjaga rahasia saya.	Aku harus menjaga rahasianya.	teg2ind
+Mlaku neng ngarepe nyong.	Berjalanlah di depanku.	Berjalan di depanku.	teg2ind
+kowen balik jam pira.	Kamu pulang jam berapa.	Kamu kembali jam berapa.	teg2ind
+Bisa kowen ngomong bahasa Inggris.	Bisakah kau menggunakan bahasa Inggris.	Dapatkah Anda berbicara bahasa Inggris.	teg2ind
+kowen bisa lunga main boling karo Tom nék kowen gelem.	Kau bisa pergi bermain boling dengan Tom kalau kau mau.	Kau bisa pergi bermain boling dengan Tom jika kau mau.	teg2ind
+dhéwék wong sing gampang bergaul.	Kami seorang yang mudah bergaul.	Kami adalah orang yang mudah bergaul.	teg2ind
+Nyong seneng lagu kiyé.	Aku sangat suka lagu ini.	Aku suka sebuah lagu ini.	teg2ind
+Bocah cilik ora bisa ngerti kahanan dhéwéké.	Anak kecil tidak bisa memahami situasi itu.	Anak kecil tidak bisa mengetahui keadaan itu.	teg2ind
+dhéwéké lagi pada mangan apel.	Mereka sedang memakan apel.	Mereka sedang makan apel.	teg2ind
+Tom ngedena pensilé nang duwur meja.	Tom meletakkan pensilnya di atas meja.	Tom meletakkan pensilnya di atas meja.	teg2ind
+dhéwéké jarang nonton TV.	Dia jarang nonton TV.	Dia jarang menonton TV.	teg2ind
+Suhuné panas nemen nyampé nyong bé pingsan.	Suhunya sangat panas hingga aku pun pingsan.	Suhunya sangat panas menyambutku dan pingsan.	teg2ind
+Nyong luwih seneng mawar putih daripada mawar abang.	Aku lebih suka mawar putih daripada mawar merah.	Aku lebih suka mawar putih daripada mawar merah.	teg2ind
+Dasine ucul.	Dasimu lepas.	Dasannya lepas.	teg2ind
+Tolong ndeleng gambbar kuwé .	Tolong lihat gambar itu.	Tolong lihat gambbar itu.	teg2ind
+Tom belajar dengan tekun.	Tom belajar dengan tekun.	Tom belajar dengan tekun.	teg2ind
+Tom kangen nemen keluargane.	Tom sangat merindukan keluarganya.	Tom sangat rindu pada keluarganya.	teg2ind
+Tom rindu nemen keluargané.	Tom sangat merindukan keluarganya.	Tom sangat rindu pada keluarganya.	teg2ind
+kowen katon pucet nemen.	Kamu terlihat sangat pucat.	Kau terlihat sangat pucat.	teg2ind
+Tom ora ngajak ngomong Mary awit sewenginan.	Tom tidak mengajak bicara Mary selama semalaman.	Tom tidak mengajak bicara Mary sejak semalam.	teg2ind
+Rusa kuwé dibunuh daning para pemburu.	Rusa itu dibunuh oleh para pemburu.	Rusa itu dibunuh oleh para pemburu.	teg2ind
+Pesawatku mudhun neng Boston pas sadurungé badai teka.	Pesawat kami mendarat di Boston tepat sebelum badai menghantam.	Pesawatku jatuh ke Boston saat sebelum badai datang.	teg2ind
+Miki kuwé énggal baé.	Tadi itu hampir saja.	Tadi itu hampir saja.	teg2ind
+Aja balik maning kowen.	Jangan pernah kau kembali.	Jangan kembali lagi kamu.	teg2ind
+dhéwéké nduwé lengen karo sikil sing dawa.	Dia memiliki lengan dan kaki yang panjang.	Dia punya lengan dan kaki yang panjang.	teg2ind
+Tom kuwé kutu buku.	Tom itu kutu buku.	Tom adalah seorang kutu buku.	teg2ind
+Tom wis ngrampungna kabèh masalahe.	Tom telah menyelesaikan semua masalahnya.	Tom telah menyelesaikan semua permasalahannya.	teg2ind
+Olih ora nyong try kiyé nduwur.	Bolehkah saya mencoba mengenakan ini.	Bolehkah saya mencoba ini tinggi.	teg2ind
+Nyong nduwé pirang-pirang barang nggo kowen.	Saya ada beberapa barang buat kamu.	Aku punya beberapa barang untukmu.	teg2ind
+tom kudu mbaca petunjuk néng pintu ping telu nggo ngarti isi petunjuk kuwé.	Tom harus membaca petunjuk di pintu tiga kali untuk mengerti isi petunjuk itu.	Tom harus membaca petunjuk di pintu tiga kali untuk mengetahui isi petunjuk itu.	teg2ind
+Nginungan anggure kuwé rasane luar biasa.	Minuman anggur itu rasanya luar biasa.	Minuman anggurnya terasa luar biasa.	teg2ind
+Tolong jukutna nyong anggure.	Tolong ambilkan aku anggurnya.	Tolong ambilkan aku anggurnya.	teg2ind
+Neng kata lain dhéwéké males.	Dengan kata lain dia malas.	Dalam kata lain dia malas.	teg2ind
+pimén yèn lunga maring bioskop?	Bagaimana kalau pergi ke bioskop?	Bagaimana kalau pergi ke bioskop?	teg2ind
+Mobil produksi Jepang dienggo neng saindenging donya.	Mobil produksi Jepang digunakan di seluruh dunia.	Mobil produksi Jepang digunakan di saindangi dunia.	teg2ind
+Apa kiyé pite kowen.	Apakah ini sepedamu.	Apa ini sepedamu.	teg2ind
+tom ora lagi bisa hidup dengan gaya hidupnya sing biasa.	Tom tidak lagi bisa hidup dengan gaya hidupnya yang biasa.	Tom tidak sedang bisa hidup dengan gaya hidup yang biasa.	teg2ind
+Percaya karo nyong.	Percaya padaku.	Percaya denganku.	teg2ind
+dhéwéké ngulurna tangané terus nyong njabat.	Ia mengulurkan tangannya dan aku pun menjabatnya.	Dia merelakan tangannya dan saya menjabat.	teg2ind
+dhéwéké salaman karo batiré.	Dia bersalaman dengan temannya.	Dia berjabat tangan dengan temannya.	teg2ind
+dhéwék nari meluni alunan musik.	Kami menari mengikuti alunan musik.	Kami berdansa melalui alunan musik.	teg2ind
+kowen pan nginung teh?	Kamu mau minum teh?	Maukah kau minum teh?	teg2ind
+Lanangé tinggal nang Tokyo saiki.	Suaminya tinggal di Tokyo sekarang.	Laki-lakinya tinggal di Tokyo sekarang.	teg2ind
+Silakan nikmati macem-macem panganan sing ana neng lemari es.	Silahkan nikmati segala macam makanan yang ada di dalam lemari es.	Silakan menikmati macam-macam makanan yang ada di lemari es.	teg2ind
+dhéwéké kudu tetep neng kené anjog Tom balik.	Kita harus tetap di sini sampai Tom kembali.	Dia harus tinggal di sini sampai Tom pulang.	teg2ind
+Apa ana restoran Korea sing enak?	Apakah ada restoran Korea yang enak?	Apa ada restoran Korea yang enak?	teg2ind
+Apa kowen péngin mangan.	Kamu mau makan apa.	Apa kau ingin makan.	teg2ind
+kowen arep ana nang konser wengi kiyé?	Kamu akan ada di konser malam ini ?	Apa kau akan berada di konser malam ini?	teg2ind
+Tom ngomonge gagap.	Tom berbicara dengan gagap.	Tom berbicara dengan tegas.	teg2ind
+Tom ngomonge rada gugup.	Tom berbicara dengan gagap.	Tom berbicara agak gugup.	teg2ind
+Nyong kira kowén ora peduli bab duit.	Aku pikir kamu tidak peduli tentang uang.	Aku kira kau tidak peduli akan uang.	teg2ind
+Nyong entengna waktu 3 jam nggo golet Tom.	Aku menghabiskan waktu 3 jam untuk mencari Tom.	Saya menghabiskan waktu 3 jam untuk mencari Tom.	teg2ind
+Nyong olih nile F nang pelajaran kimia.	Aku mendapat nilai F di pelajaran kimia.	Saya mendapat nilai F dalam pelajaran kimia.	teg2ind
+Tom pinter masak.	Tom pandai dalam hal memasak.	Tom pandai memasak.	teg2ind
+Sampai ketemu minggu ngarep.	Sampai jumpa minggu depan.	Sampai bertemu minggu depan.	teg2ind
+Nyong bisa nglakonine.	Aku bisa melakukannya.	Aku bisa melakukannya.	teg2ind
+Nyong lagi diet.	Aku sedang melakukan diet.	Aku sedang diti.	teg2ind
+dhéwéké ngejak Tom lunga mancing.	Dia mengajak Tom pergi memancing.	Dia mengajak Tom pergi memancing.	teg2ind
+Supermarketé buka pas jam sepuluh.	Supermarketnya buka jam sepuluh tepat.	Supermarketnya buka pada pukul sepuluh.	teg2ind
+Nyong ora nyalahna kowen.	Aku tidak menyalahkanmu.	Aku tidak menyalahkanmu.	teg2ind
+Pirang sué kowen karo Tom bareng?	Berapa lama kamu dan Tom bersama?	Berapa lama kamu dan Tom bersama?	teg2ind
+nék kowen ora gelem ketinggalan sepur, mending cepet-cepet baé.	Kalau kamu tidak mau ketinggalan kereta, lebih baik kamu bergegas.	Jika kamu tidak ingin ketinggalan kereta, sebaiknya Anda bergegas.	teg2ind
+Pihak kepolisian janji nggo nyelidiki kasus kuwé.	Pihak kepolisian berjanji untuk menyelidiki kasus itu.	Pihak kepolisian berjanji untuk menyelidiki kasus ini.	teg2ind
+Ndi jasmu.	Mana jasmu.	Mana jasmu.	teg2ind
+Ora tau dhéwéké ngimpi nék anaké bakal nglakoni bunuh diri.	Tidak pernah ia bermimpi kalau anaknya akan bunuh diri.	Tak pernah dia mimpi bahwa anaknya akan bunuh diri.	teg2ind
+Sing kuwé.	Yang itu kan.	Yang itu.	teg2ind
+Pantaine ana nang sebelah ndi.	Pantainya ada di sebelah mana.	Pantainya ada di sebelah mana.	teg2ind
+bise durung teka.	Bisnya belum datang.	Busnya belum datang.	teg2ind
+Hal kuwé ngélingna nyong maring sesuatu.	Hal itu mengingatkanku pada sesuatu.	Hal itu mengingatkanku pada sesuatu.	teg2ind
+Ekonomi Amerika kuwi sing paling gedhé neng donya.	Perekonomian Amerika Serikat adalah yang terbesar di dunia.	Ekonomi Amerika adalah yang terbesar di dunia.	teg2ind
+Teruslah membaca.	Teruslah membaca.	Teruslah membaca.	teg2ind
+Nyong pan nggawa maning.	Aku akan membawanya kembali.	Aku akan membawanya kembali.	teg2ind
+Nang suraté tertulis nék dhéwéké bakal teka nang kené dina Minggu ésuk.	Di suratnya tertulis kalau dia akan tiba hari Minggu besok.	Di suratnya tertulis bahwa ia akan datang di sini pada Minggu pagi.	teg2ind

@@ -1,0 +1,39 @@
+{
+  "Percakapan": {
+    "raw": 7140,
+    "empty": 2,
+    "after_dedup": 6746,
+    "groups": 6320,
+    "val_dibuang_sama_persis": 0,
+    "val_dibuang_near_dup": 38,
+    "test_dibuang_sama_persis": 0,
+    "test_dibuang_near_dup": 38,
+    "train": 5397,
+    "val": 637,
+    "test": 636,
+    "metode_test": {
+      "terjemah_tatoeba": 636
+    }
+  },
+  "Kumparan": {
+    "raw": 12503,
+    "empty": 0,
+    "after_dedup": 12472,
+    "groups": 12414,
+    "val_dibuang_sama_persis": 0,
+    "val_dibuang_near_dup": 6,
+    "test_dibuang_sama_persis": 0,
+    "test_dibuang_near_dup": 7,
+    "train": 9978,
+    "val": 1241,
+    "test": 1240,
+    "metode_test": {
+      "terjemah_berita": 1240
+    }
+  },
+  "Mix": {
+    "train": 15375,
+    "val": 1878,
+    "test": 1876
+  }
+}

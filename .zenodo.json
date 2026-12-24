@@ -1,0 +1,13 @@
+{
+  "title": "Tegalan-Indonesian parallel corpus and translation benchmark (partial release)",
+  "upload_type": "dataset",
+  "description": "Conversational subset of a Tegalan-Indonesian parallel corpus with fixed splits, model outputs, aggregate scores and code. The news subset is not included for copyright reasons.",
+  "creators": [
+    {"name": "Af'idah, Dwi Intan", "affiliation": "University of Harkat Negeri"},
+    {"name": "Handayani, Sharfina Febbi", "affiliation": "University of Harkat Negeri"},
+    {"name": "Wikaningtyas, Ratri", "affiliation": "University of Harkat Negeri"}
+  ],
+  "keywords": ["Tegalan", "Javanese", "Indonesian", "parallel corpus", "machine translation"],
+  "access_right": "open",
+  "license": "cc-by-2.0"
+}

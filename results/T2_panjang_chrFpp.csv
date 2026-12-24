@@ -1,0 +1,77 @@
+model,train_data,train_dir,test_dir,test_ds,len:panjang,len:pendek,len:sedang
+mbart,Kumparan,bidi,ind2teg,Kumparan,79.65 ± 0.15,74.10 ± 0.81,77.31 ± 0.17
+mbart,Kumparan,bidi,ind2teg,Percakapan,,51.50 ± 0.54,49.51 ± 0.22
+mbart,Kumparan,bidi,teg2ind,Kumparan,83.41 ± 0.16,76.48 ± 0.98,80.10 ± 0.32
+mbart,Kumparan,bidi,teg2ind,Percakapan,,58.71 ± 0.38,63.00 ± 0.68
+mbart,Kumparan,ind2teg,ind2teg,Kumparan,79.59 ± 0.07,74.01 ± 1.68,77.68 ± 0.21
+mbart,Kumparan,ind2teg,ind2teg,Percakapan,,51.95 ± 0.60,49.52 ± 0.32
+mbart,Kumparan,teg2ind,teg2ind,Kumparan,83.55 ± 0.17,76.12 ± 0.55,80.34 ± 0.26
+mbart,Kumparan,teg2ind,teg2ind,Percakapan,,59.40 ± 0.24,63.64 ± 0.18
+mbart,Mix,bidi,ind2teg,Kumparan,79.17 ± 0.17,74.50 ± 1.18,77.17 ± 0.17
+mbart,Mix,bidi,ind2teg,Percakapan,,69.38 ± 0.10,60.13 ± 0.65
+mbart,Mix,bidi,teg2ind,Kumparan,83.34 ± 0.07,75.73 ± 0.86,80.21 ± 0.06
+mbart,Mix,bidi,teg2ind,Percakapan,,72.92 ± 0.84,73.58 ± 0.86
+mbart,Mix,ind2teg,ind2teg,Kumparan,79.20 ± 0.33,74.24 ± 0.18,77.32 ± 0.18
+mbart,Mix,ind2teg,ind2teg,Percakapan,,69.94 ± 0.15,60.38 ± 1.01
+mbart,Mix,teg2ind,teg2ind,Kumparan,83.59 ± 0.03,75.97 ± 0.80,80.50 ± 0.12
+mbart,Mix,teg2ind,teg2ind,Percakapan,,73.62 ± 0.23,74.15 ± 0.86
+mbart,Percakapan,bidi,ind2teg,Kumparan,38.00 ± 3.19,46.63 ± 1.10,41.60 ± 0.92
+mbart,Percakapan,bidi,ind2teg,Percakapan,,69.21 ± 0.64,59.64 ± 0.46
+mbart,Percakapan,bidi,teg2ind,Kumparan,41.31 ± 3.10,45.73 ± 1.38,47.72 ± 0.95
+mbart,Percakapan,bidi,teg2ind,Percakapan,,71.00 ± 0.60,70.76 ± 0.33
+mbart,Percakapan,ind2teg,ind2teg,Kumparan,41.55 ± 0.77,49.67 ± 0.52,43.66 ± 0.33
+mbart,Percakapan,ind2teg,ind2teg,Percakapan,,69.51 ± 0.36,60.74 ± 0.73
+mbart,Percakapan,teg2ind,teg2ind,Kumparan,52.04 ± 1.50,48.66 ± 1.16,52.06 ± 0.25
+mbart,Percakapan,teg2ind,teg2ind,Percakapan,,71.59 ± 0.24,71.68 ± 0.15
+mt5,Kumparan,bidi,ind2teg,Kumparan,74.80 ± 0.11,70.44 ± 0.08,71.99 ± 0.06
+mt5,Kumparan,bidi,ind2teg,Percakapan,,48.86 ± 0.37,47.41 ± 0.07
+mt5,Kumparan,bidi,teg2ind,Kumparan,78.88 ± 0.06,68.60 ± 0.89,74.01 ± 0.01
+mt5,Kumparan,bidi,teg2ind,Percakapan,,54.99 ± 0.29,59.02 ± 0.31
+mt5,Kumparan,ind2teg,ind2teg,Kumparan,74.70 ± 0.07,70.90 ± 0.03,72.28 ± 0.09
+mt5,Kumparan,ind2teg,ind2teg,Percakapan,,49.18 ± 0.46,47.82 ± 0.28
+mt5,Kumparan,teg2ind,teg2ind,Kumparan,79.44 ± 0.10,69.04 ± 0.42,74.82 ± 0.16
+mt5,Kumparan,teg2ind,teg2ind,Percakapan,,56.42 ± 0.13,60.42 ± 0.20
+mt5,Mix,bidi,ind2teg,Kumparan,75.37 ± 0.18,70.20 ± 0.83,72.90 ± 0.13
+mt5,Mix,bidi,ind2teg,Percakapan,,65.63 ± 0.19,59.83 ± 0.53
+mt5,Mix,bidi,teg2ind,Kumparan,79.70 ± 0.11,68.65 ± 0.15,75.13 ± 0.04
+mt5,Mix,bidi,teg2ind,Percakapan,,67.56 ± 0.23,69.16 ± 0.15
+mt5,Mix,ind2teg,ind2teg,Kumparan,75.27 ± 0.12,72.21 ± 0.64,73.05 ± 0.05
+mt5,Mix,ind2teg,ind2teg,Percakapan,,65.20 ± 0.15,59.27 ± 0.13
+mt5,Mix,teg2ind,teg2ind,Kumparan,80.18 ± 0.11,69.51 ± 0.12,75.87 ± 0.04
+mt5,Mix,teg2ind,teg2ind,Percakapan,,67.61 ± 0.22,70.42 ± 0.18
+mt5,Percakapan,bidi,ind2teg,Kumparan,43.57 ± 0.45,45.37 ± 0.69,46.97 ± 0.06
+mt5,Percakapan,bidi,ind2teg,Percakapan,,62.95 ± 0.40,59.91 ± 0.48
+mt5,Percakapan,bidi,teg2ind,Kumparan,47.65 ± 0.83,46.83 ± 0.16,50.43 ± 0.42
+mt5,Percakapan,bidi,teg2ind,Percakapan,,63.43 ± 0.59,65.79 ± 0.48
+mt5,Percakapan,ind2teg,ind2teg,Kumparan,45.38 ± 1.57,45.76 ± 1.09,49.46 ± 0.78
+mt5,Percakapan,ind2teg,ind2teg,Percakapan,,62.44 ± 0.80,58.80 ± 0.78
+mt5,Percakapan,teg2ind,teg2ind,Kumparan,48.54 ± 0.27,48.32 ± 0.43,52.94 ± 0.09
+mt5,Percakapan,teg2ind,teg2ind,Percakapan,,63.79 ± 0.38,66.44 ± 0.15
+nllb,Kumparan,bidi,ind2teg,Kumparan,79.54 ± 0.24,73.58 ± 0.04,77.85 ± 0.12
+nllb,Kumparan,bidi,ind2teg,Percakapan,,54.99 ± 0.61,50.01 ± 0.93
+nllb,Kumparan,bidi,teg2ind,Kumparan,83.63 ± 0.10,75.42 ± 1.01,81.01 ± 0.21
+nllb,Kumparan,bidi,teg2ind,Percakapan,,63.88 ± 0.47,69.42 ± 0.59
+nllb,Kumparan,ind2teg,ind2teg,Kumparan,79.51 ± 0.12,75.63 ± 1.10,78.09 ± 0.06
+nllb,Kumparan,ind2teg,ind2teg,Percakapan,,55.99 ± 0.51,51.39 ± 0.12
+nllb,Kumparan,teg2ind,teg2ind,Kumparan,83.93 ± 0.10,76.00 ± 0.83,81.20 ± 0.15
+nllb,Kumparan,teg2ind,teg2ind,Percakapan,,63.95 ± 0.64,69.76 ± 0.29
+nllb,Mix,bidi,ind2teg,Kumparan,79.23 ± 0.55,73.61 ± 0.22,77.57 ± 0.26
+nllb,Mix,bidi,ind2teg,Percakapan,,70.49 ± 0.33,60.15 ± 1.22
+nllb,Mix,bidi,teg2ind,Kumparan,83.58 ± 0.11,75.65 ± 0.71,80.81 ± 0.13
+nllb,Mix,bidi,teg2ind,Percakapan,,74.35 ± 0.68,77.39 ± 0.36
+nllb,Mix,ind2teg,ind2teg,Kumparan,79.52 ± 0.55,74.30 ± 0.53,77.50 ± 0.27
+nllb,Mix,ind2teg,ind2teg,Percakapan,,70.04 ± 0.54,61.07 ± 0.73
+nllb,Mix,teg2ind,teg2ind,Kumparan,83.80 ± 0.10,75.55 ± 0.80,81.10 ± 0.11
+nllb,Mix,teg2ind,teg2ind,Percakapan,,74.92 ± 0.27,77.43 ± 0.60
+nllb,Percakapan,bidi,ind2teg,Kumparan,44.28 ± 1.76,54.10 ± 1.33,44.86 ± 1.60
+nllb,Percakapan,bidi,ind2teg,Percakapan,,69.93 ± 1.25,62.84 ± 0.14
+nllb,Percakapan,bidi,teg2ind,Kumparan,70.97 ± 0.66,56.35 ± 0.98,64.50 ± 0.92
+nllb,Percakapan,bidi,teg2ind,Percakapan,,72.75 ± 0.81,76.30 ± 0.65
+nllb,Percakapan,ind2teg,ind2teg,Kumparan,43.55 ± 1.21,54.32 ± 0.42,44.87 ± 1.36
+nllb,Percakapan,ind2teg,ind2teg,Percakapan,,69.70 ± 0.39,62.92 ± 1.17
+nllb,Percakapan,teg2ind,teg2ind,Kumparan,73.16 ± 0.33,60.96 ± 0.83,66.94 ± 0.34
+nllb,Percakapan,teg2ind,teg2ind,Percakapan,,73.51 ± 0.94,77.33 ± 0.14
+nllb,ZS,none,ind2teg,Kumparan,51.59 ± 0.00,37.88 ± 0.00,43.81 ± 0.00
+nllb,ZS,none,ind2teg,Percakapan,,36.72 ± 0.00,39.71 ± 0.00
+nllb,ZS,none,teg2ind,Kumparan,69.30 ± 0.00,52.19 ± 0.00,63.08 ± 0.00
+nllb,ZS,none,teg2ind,Percakapan,,57.67 ± 0.00,62.54 ± 0.00
