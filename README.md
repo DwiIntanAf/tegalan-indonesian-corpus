@@ -1,5 +1,8 @@
 # Tegalan–Indonesian parallel corpus and benchmark: partial release
 
+Archived version: https://doi.org/10.5281/zenodo.25604650
+Repository: https://github.com/DwiIntanAf/tegalan-indonesian-corpus
+
 ## Contents
 - `data/`: conversational subset, group split with seed 42: 5,397 training, 637 validation, 636 test pairs (TSV: tegalan, indonesian).
 - `predictions/`: model outputs on the conversational test set (122 files; columns src, ref, hyp, dir).
