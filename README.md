@@ -7,7 +7,9 @@ Repository: https://github.com/DwiIntanAf/tegalan-indonesian-corpus
 - `data/`: conversational subset, group split with seed 42: 5,397 training, 637 validation, 636 test pairs (TSV: tegalan, indonesian).
 - `predictions/`: model outputs on the conversational test set (122 files; columns src, ref, hyp, dir).
 - `results/`: aggregate scores, significance tests and split statistics for all configurations.
-- `code/`: training and evaluation notebook.
+- `code/`: training and evaluation notebook. It is set to the `proper` protocol reported in the paper and expects the full corpus as plain-text files
+  (one sentence per line, `<Domain>Tegalan.txt` / `<Domain>Indonesia.txt`), including the news subset that is not distributed here;
+  set the data and output paths before running. Runs were distributed over several GPUs, so exact scores may differ slightly on rerun.
 
 ## Not included
 The news subset (12,472 pairs after deduplication) consists of Tegalan-language news text from the Kumparan portal translated into Indonesian, whose copyright
